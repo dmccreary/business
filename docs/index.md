@@ -5,6 +5,8 @@ description: 'An ABET-aligned intelligent textbook on business fundamentals for 
 
 # Business Fundamentals
 
+![](./img/cover.png)
+
 An ABET-aligned intelligent textbook on business fundamentals for high school students — from entrepreneurship and operations to finance, strategy, and organizational behavior.
 
 ## Getting Started

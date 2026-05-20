@@ -23,6 +23,11 @@ Assume readers:
 - benefit from concrete examples before abstraction
 - need clear scaffolding when quantitative or strategic ideas become complex
 
+## Length of Chapters
+
+For each chapter that covers 18 concepts, target about 7,000 words per chapter.  
+This course will have longer text than many other textbooks.
+
 ## Tone
 
 The tone should be:
