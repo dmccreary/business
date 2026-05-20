@@ -82,6 +82,16 @@ Students should come away understanding that international expansion is not one
 single choice. It is a bundle of connected choices about market access,
 branding, culture, finance, operations, and risk.
 
+## Why Domestic Success Does Not Guarantee Global Success
+
+A business that performs well at home may still struggle abroad because:
+
+- customer expectations differ
+- pricing norms differ
+- competitors are stronger locally
+- distribution systems work differently
+- brand meaning does not transfer automatically
+
 ## 1. Globalization and International Trade
 
 **Globalization** refers to the increasing interconnectedness of economies,
@@ -174,6 +184,12 @@ Tariff barriers can affect:
 This is why trade policy becomes part of strategic analysis rather than just a
 background detail.
 
+### Exchange Risk and Managerial Response
+
+Businesses cannot always prevent currency movement, but they can respond more
+carefully by reviewing pricing, diversifying sourcing, and challenging their
+assumptions about future exchange conditions.
+
 ## 3. Cross-Cultural Management, Localization, and Global Branding
 
 ### Cross-Cultural Management
@@ -214,6 +230,11 @@ Localization is not limited to translating a slogan. It may involve:
 - adjusting price points to local income and expectations
 - choosing different channels because customers shop differently
 - altering customer service style
+
+### Global Branding and Local Relevance
+
+The strongest global brands are often recognizable for a few core ideas rather
+than for identical execution everywhere.
 
 ### Cross-Cultural Management Inside the Firm
 
@@ -267,6 +288,12 @@ These options vary in:
 Students can simplify market entry by asking: how much control does the
 business need, and how much risk can it absorb?
 
+### Licensing and Control Tension
+
+Licensing can help a firm move faster into a market with lower capital
+commitment, but it may weaken control over quality, customer experience, and
+brand presentation.
+
 ### Exporting, Licensing, and FDI in Sequence
 
 Some firms move through these entry modes over time. They may begin with
@@ -319,6 +346,11 @@ Global supply chains are not just logistics maps. They influence:
 - labor oversight
 - resilience during disruption
 
+### Supply Chains and Reputation
+
+The longer and less visible a supply chain becomes, the more difficult it can
+be for a business to monitor standards confidently.
+
 ## 6. Geopolitical Risk, Labor Standards, and Global Competition
 
 ### Geopolitical Risk
@@ -361,6 +393,12 @@ face rivals that are:
 - faster because of technology
 - stronger because of local cultural knowledge
 - more trusted because of established regional reputation
+
+### Local Competitors Know Local Habits
+
+International entrants may underestimate how strong local businesses can be.
+Local firms often understand shopping rhythms, trusted channels, and local
+price expectations better.
 
 !!! mascot-warning "Cheaper Is Not the Same as Better"
     <img src="../../img/mascot/warning.png" class="mascot-admonition-img" alt="Quinn warning pose">
@@ -487,7 +525,14 @@ conditions in:
 
 This exercise helps students connect entry mode, localization, and risk.
 
-## 13. Applied Reflection
+## 13. Additional Questions for Global Analysis
+
+- What assumptions is the business making about foreign customers?
+- Which cost advantage might disappear if risk increases?
+- Where does the strategy rely too heavily on one supplier, route, or country?
+- Which element of the brand is universal, and which element is market-specific?
+
+## 14. Applied Reflection
 
 Choose a global brand or product category and write a short analysis covering:
 
@@ -497,7 +542,7 @@ Choose a global brand or product category and write a short analysis covering:
 - one labor or standards issue that might matter
 - whether the brand seems globally consistent or too standardized
 
-## 14. Extended Example: Localization vs Standardization
+## 15. Extended Example: Localization vs Standardization
 
 Consider a snack brand entering two markets:
 
@@ -514,7 +559,13 @@ This is why global strategy often requires a middle path:
 - keep the core brand recognizable
 - adapt the product and message where customer expectations differ meaningfully
 
-## 15. Practice Questions
+### What Students Should Take From the Example
+
+This comparison shows that localization is not a sign of strategic weakness. It
+is often a sign that the business understands how value is interpreted
+differently across markets.
+
+## 16. Practice Questions
 
 1. Define globalization and international trade.
 2. Explain how trade blocs and tariff barriers affect business.
@@ -527,7 +578,7 @@ This is why global strategy often requires a middle path:
 9. Describe geopolitical risk and labor standards.
 10. Explain how global competition changes strategy.
 
-## 16. MicroSim Idea
+## 17. MicroSim Idea
 
 **MicroSim: Go Global Planner**
 
@@ -547,7 +598,7 @@ Outputs show likely effects on:
 - speed
 - reputation
 
-## 15. Key Takeaways
+## 18. Key Takeaways
 
 - Globalization increases both opportunity and complexity.
 - International trade is shaped by policy, currency, and logistics.

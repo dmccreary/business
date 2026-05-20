@@ -548,7 +548,15 @@ Students can use this basic workflow:
 9. explain implementation and evaluation
 10. reflect on limitations and present the findings clearly
 
-## 13. Applied Reflection
+## 13. Questions to Check Draft Quality
+
+- Does the research question stay consistent throughout the project?
+- Does each section move the argument forward?
+- Is each business tool relevant to the issue?
+- Does the recommendation solve the actual problem identified?
+- Are limitations acknowledged honestly?
+
+## 14. Applied Reflection
 
 Imagine you are preparing an IA-style investigation for a small café, shop, or
 student business. Write a short planning note covering:
@@ -559,7 +567,7 @@ student business. Write a short planning note covering:
 - one business tool you would use
 - one way you would evaluate your final recommendation
 
-## 14. Extended Example: Improving a Survey
+## 15. Extended Example: Improving a Survey
 
 Suppose a student wants to know whether a café should extend evening opening
 hours.
@@ -577,7 +585,13 @@ That question is leading and emotionally loaded. A stronger approach would ask:
 This example shows how questionnaire design affects validity. Better questions
 create better evidence, and better evidence creates stronger recommendations.
 
-## 15. Practice Questions
+### Phase 2: From Survey to Recommendation
+
+Once the survey improves, the student is in a better position to decide whether
+extended evening hours are genuinely supported by customer behavior or only by
+general enthusiasm.
+
+## 16. Practice Questions
 
 1. Explain the purpose of case study analysis.
 2. Define evidence-based judgment.
@@ -590,7 +604,7 @@ create better evidence, and better evidence creates stronger recommendations.
 9. Describe what makes a recommendation strong.
 10. Explain why implementation and evaluation should follow the recommendation.
 
-## 16. MicroSim Idea
+## 17. MicroSim Idea
 
 **MicroSim: IA Investigation Planner**
 
@@ -609,7 +623,7 @@ Outputs show likely effects on:
 - clarity of conclusion
 - implementation realism
 
-## 17. Key Takeaways
+## 18. Key Takeaways
 
 - Strong business investigations begin with focused questions.
 - Evidence-based judgment depends on relevant, reliable, and valid information.

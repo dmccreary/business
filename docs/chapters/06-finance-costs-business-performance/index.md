@@ -59,6 +59,12 @@ This chapter moves through finance in four layers:
 The goal is not to turn students into accountants. The goal is to help them
 read business numbers with enough confidence to ask better questions.
 
+## Why Finance Often Feels Harder Than It Is
+
+Finance can look intimidating because it compresses a lot of business activity
+into a small number of figures. Students often improve when they remember that
+every number reflects a real business event.
+
 ## 1. Why Finance Matters
 
 Every business decision eventually touches money. Hiring staff, buying stock,
@@ -161,6 +167,10 @@ repayment, but it still has a cost because ownership and influence are being
 shared. Students should ask not only, "How much money can we raise?" but also,
 "What kind of pressure or control comes with that money?"
 
+### Funding Choices and Strategic Flexibility
+
+Finance choices also affect how flexible the business remains later.
+
 ## 3. Fixed Costs, Variable Costs, Contribution, and Break-Even
 
 ### Fixed Costs
@@ -242,6 +252,12 @@ drops, costs rise, or cash timing becomes worse. Break-even analysis is useful
 because it clarifies the relationship between cost and output, not because it
 removes uncertainty.
 
+### Contribution and Strategic Choice
+
+Contribution analysis can also influence strategy. A business may discover that
+one product line contributes strongly while another contributes little despite
+high sales volume.
+
 ## 4. Financial Statements
 
 ### Income Statement
@@ -298,6 +314,11 @@ One helpful way to think about the three statements is:
 
 Together they help students avoid drawing conclusions from one number alone.
 
+### Accounting View vs Management View
+
+Students should notice that financial statements are not only records for the
+past. Managers use them to ask forward-looking questions.
+
 ## 5. Working Capital and Ratio Analysis
 
 ### Working Capital
@@ -342,6 +363,11 @@ Suppose a business has improving profitability but weakening liquidity. That
 combination may suggest the firm is growing successfully in one sense while also
 stretching its short-term finances too far.
 
+### When Ratios Disagree
+
+Sometimes ratios point in different directions. That does not mean the analysis
+failed. It means the business situation is mixed.
+
 Students should not memorize ratios as disconnected formulas. The key question
 is always: what does the ratio suggest about the business?
 
@@ -381,6 +407,9 @@ Cash budgeting becomes especially useful before:
 - opening a second location
 - buying equipment
 
+Because these decisions often create early outflows before later inflows, cash
+timing can become more dangerous than profitability on paper.
+
 ## 7. Investment Appraisal: Payback Period and Net Present Value
 
 ### Payback Period
@@ -412,6 +441,12 @@ NPV is built on the idea that money available now is generally more valuable
 than the same amount received later. Students do not need advanced finance
 theory to grasp the basic logic: time matters because money can be used,
 invested, or lost in the meantime.
+
+### Payback and Risk Preference
+
+Managers who are especially worried about uncertainty may favor shorter
+payback, while managers focused on stronger long-term value may pay closer
+attention to NPV.
 
 ### Payback vs NPV
 
@@ -458,6 +493,10 @@ meant to clarify.
 Bayview Bikes eventually realizes that the financial question is also a
 strategic question. If it underinvests, service quality and growth may stall.
 If it overinvests too early, repayment pressure may weaken the whole business.
+
+### Phase 4: Monitoring After Investment
+
+Once investment decisions are made, the business still needs follow-up.
 
 ## 9. Common Financial Mistakes
 
@@ -528,7 +567,15 @@ and strategic risk.
 The formal calculation may be more common in larger firms, but the underlying
 idea of comparing future value with present cost is relevant at many scales.
 
-## 12. Extended Case: Blue Harbor Repairs
+## 13. Additional Financial Questions
+
+- What does this funding source cost beyond money?
+- Which cost is most likely to change if output changes?
+- How much room exists above break-even?
+- Which statement best reveals the current problem?
+- Is the business's main risk profitability, liquidity, or efficiency?
+
+## 14. Extended Case: Blue Harbor Repairs
 
 Blue Harbor Repairs is considering buying upgraded equipment that would improve
 service speed and allow more bike repair jobs each week.
@@ -556,7 +603,7 @@ The larger equipment option looks stronger over the long term, but only if
 demand assumptions are realistic. The business decides to proceed in stages so
 it does not create more repayment pressure than its cash flow can handle.
 
-## 13. Analysis Toolkit
+## 15. Analysis Toolkit
 
 - What funding source best matches the need?
 - Which costs are fixed and which are variable?
@@ -568,7 +615,7 @@ it does not create more repayment pressure than its cash flow can handle.
 - What timing problem might appear in the cash budget?
 - Which investment appraisal tool best fits the decision?
 
-## 14. Applied Reflection
+## 16. Applied Reflection
 
 Imagine a business you know wants to add a new product line. Write a short
 analysis covering:
@@ -579,7 +626,7 @@ analysis covering:
 - the likely cash flow pressure during setup
 - one ratio or investment tool that would improve decision-making
 
-## 15. Practice Questions
+## 17. Practice Questions
 
 1. Compare equity finance and debt finance.
 2. Explain why venture capital can be attractive but demanding.
@@ -593,7 +640,7 @@ analysis covering:
 9. Explain how a cash budget helps a business avoid trouble.
 10. Compare payback period and net present value.
 
-## 16. MicroSim Idea
+## 18. MicroSim Idea
 
 **MicroSim: Finance Decision Lab**
 
@@ -614,7 +661,7 @@ Outputs show:
 - payback period
 - NPV estimate
 
-## 17. Key Takeaways
+## 19. Key Takeaways
 
 - Sources of finance affect risk, control, and flexibility.
 - Cost behavior matters because it shapes contribution and break-even.
