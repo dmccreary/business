@@ -32,8 +32,18 @@ nav:
 
   - Chapters:
       - List of Chapters: chapters/index.md
-      # Add chapter entries here as content is generated, e.g.:
-      # - 1. Introduction: chapters/01-introduction/index.md
+      - 1. Business Foundations: chapters/01-business-foundations/index.md
+      - 2. External Environment and Market Forces: chapters/02-external-environment-market-forces/index.md
+      - 3. Organizations, Ownership, and Governance: chapters/03-organizations-ownership-governance/index.md
+      - 4. Strategy, Growth, and Competitive Positioning: chapters/04-strategy-growth-competitive-positioning/index.md
+      - 5. People, Leadership, and Organizational Performance: chapters/05-people-leadership-organizational-performance/index.md
+      - 6. Finance, Costs, and Business Performance: chapters/06-finance-costs-business-performance/index.md
+      - 7. Marketing, Customers, and Brand Strategy: chapters/07-marketing-customers-brand-strategy/index.md
+      - 8. Operations, Quality, and Supply Systems: chapters/08-operations-quality-supply-systems/index.md
+      - 9. Quantitative Analysis for Business Decisions: chapters/09-quantitative-analysis-business-decisions/index.md
+      - 10. Ethics, Responsibility, and Sustainable Business: chapters/10-ethics-responsibility-sustainable-business/index.md
+      - 11. Global Business and International Strategy: chapters/11-global-business-international-strategy/index.md
+      - 12. Research, Internal Assessment, and Business Recommendations: chapters/12-research-internal-assessment-business-recommendations/index.md
 
   - Learning Graph:
       - Introduction: learning-graph/index.md
