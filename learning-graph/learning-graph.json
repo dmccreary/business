@@ -1,0 +1,2641 @@
+{
+  "metadata": {
+    "title": "International Baccalaureate Business Management HL Learning Graph",
+    "description": "A 216-concept dependency graph for International Baccalaureate Business Management HL spanning business foundations, strategy, human resources, finance, marketing, operations, ethics, globalization, and internal assessment research.",
+    "creator": "Dan McCreary",
+    "date": "2026-05-19",
+    "version": "1.0",
+    "format": "Learning Graph JSON v1.0",
+    "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+    "license": "CC BY-NC-SA 4.0 DEED"
+  },
+  "groups": {
+    "FOUND": {
+      "classifierName": "Business Foundations",
+      "color": "SteelBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ENV": {
+      "classifierName": "External Environment",
+      "color": "DarkSlateBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ORG": {
+      "classifierName": "Organization And Governance",
+      "color": "DarkGreen",
+      "font": {
+        "color": "white"
+      }
+    },
+    "STRAT": {
+      "classifierName": "Strategy And Growth",
+      "color": "LimeGreen",
+      "font": {
+        "color": "black"
+      }
+    },
+    "HRM": {
+      "classifierName": "Human Resource Management",
+      "color": "Gold",
+      "font": {
+        "color": "black"
+      }
+    },
+    "FINA": {
+      "classifierName": "Finance And Accounts",
+      "color": "DarkGoldenrod",
+      "font": {
+        "color": "white"
+      }
+    },
+    "MKTG": {
+      "classifierName": "Marketing",
+      "color": "Khaki",
+      "font": {
+        "color": "black"
+      }
+    },
+    "OPS": {
+      "classifierName": "Operations And Supply Chains",
+      "color": "Teal",
+      "font": {
+        "color": "white"
+      }
+    },
+    "DATA": {
+      "classifierName": "Quantitative Analysis",
+      "color": "DodgerBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ETHC": {
+      "classifierName": "Ethics And Sustainability",
+      "color": "Crimson",
+      "font": {
+        "color": "white"
+      }
+    },
+    "GLOB": {
+      "classifierName": "Global Business",
+      "color": "MediumPurple",
+      "font": {
+        "color": "white"
+      }
+    },
+    "IA": {
+      "classifierName": "Research And Assessment",
+      "color": "Orange",
+      "font": {
+        "color": "black"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Business Purpose",
+      "group": "FOUND",
+      "shape": "box"
+    },
+    {
+      "id": 2,
+      "label": "Needs And Wants",
+      "group": "FOUND",
+      "shape": "box"
+    },
+    {
+      "id": 3,
+      "label": "Scarcity",
+      "group": "FOUND",
+      "shape": "box"
+    },
+    {
+      "id": 4,
+      "label": "Opportunity Cost",
+      "group": "FOUND"
+    },
+    {
+      "id": 5,
+      "label": "Goods And Services",
+      "group": "FOUND"
+    },
+    {
+      "id": 6,
+      "label": "Value Proposition",
+      "group": "FOUND"
+    },
+    {
+      "id": 7,
+      "label": "Inputs Processes Outputs",
+      "group": "FOUND"
+    },
+    {
+      "id": 8,
+      "label": "Added Value",
+      "group": "FOUND"
+    },
+    {
+      "id": 9,
+      "label": "Revenue",
+      "group": "FOUND"
+    },
+    {
+      "id": 10,
+      "label": "Cost",
+      "group": "FOUND"
+    },
+    {
+      "id": 11,
+      "label": "Profit",
+      "group": "FOUND"
+    },
+    {
+      "id": 12,
+      "label": "Cash Flow",
+      "group": "FOUND"
+    },
+    {
+      "id": 13,
+      "label": "Stakeholder",
+      "group": "FOUND"
+    },
+    {
+      "id": 14,
+      "label": "Market",
+      "group": "FOUND"
+    },
+    {
+      "id": 15,
+      "label": "Competition",
+      "group": "FOUND"
+    },
+    {
+      "id": 16,
+      "label": "Risk",
+      "group": "FOUND"
+    },
+    {
+      "id": 17,
+      "label": "Decision Making",
+      "group": "FOUND"
+    },
+    {
+      "id": 18,
+      "label": "Tradeoff",
+      "group": "FOUND"
+    },
+    {
+      "id": 19,
+      "label": "Microenvironment",
+      "group": "ENV"
+    },
+    {
+      "id": 20,
+      "label": "Macroenvironment",
+      "group": "ENV"
+    },
+    {
+      "id": 21,
+      "label": "PESTLE Analysis",
+      "group": "ENV"
+    },
+    {
+      "id": 22,
+      "label": "Economic Cycle",
+      "group": "ENV"
+    },
+    {
+      "id": 23,
+      "label": "Interest Rates",
+      "group": "ENV"
+    },
+    {
+      "id": 24,
+      "label": "Inflation",
+      "group": "ENV"
+    },
+    {
+      "id": 25,
+      "label": "Exchange Rates",
+      "group": "ENV"
+    },
+    {
+      "id": 26,
+      "label": "Government Policy",
+      "group": "ENV"
+    },
+    {
+      "id": 27,
+      "label": "Regulation",
+      "group": "ENV"
+    },
+    {
+      "id": 28,
+      "label": "Technological Change",
+      "group": "ENV"
+    },
+    {
+      "id": 29,
+      "label": "Social Trends",
+      "group": "ENV"
+    },
+    {
+      "id": 30,
+      "label": "Environmental Pressure",
+      "group": "ENV"
+    },
+    {
+      "id": 31,
+      "label": "Scenario Planning",
+      "group": "ENV"
+    },
+    {
+      "id": 32,
+      "label": "Business Ecosystem",
+      "group": "ENV"
+    },
+    {
+      "id": 33,
+      "label": "Industry Dynamics",
+      "group": "ENV"
+    },
+    {
+      "id": 34,
+      "label": "Market Growth",
+      "group": "ENV"
+    },
+    {
+      "id": 35,
+      "label": "Barriers To Entry",
+      "group": "ENV"
+    },
+    {
+      "id": 36,
+      "label": "Competitive Pressure",
+      "group": "ENV"
+    },
+    {
+      "id": 37,
+      "label": "Entrepreneurship",
+      "group": "ORG"
+    },
+    {
+      "id": 38,
+      "label": "Intrapreneurship",
+      "group": "ORG"
+    },
+    {
+      "id": 39,
+      "label": "Business Objectives",
+      "group": "ORG"
+    },
+    {
+      "id": 40,
+      "label": "Mission Statement",
+      "group": "ORG"
+    },
+    {
+      "id": 41,
+      "label": "Vision Statement",
+      "group": "ORG"
+    },
+    {
+      "id": 42,
+      "label": "Business Structure",
+      "group": "ORG"
+    },
+    {
+      "id": 43,
+      "label": "Sole Proprietorship",
+      "group": "ORG"
+    },
+    {
+      "id": 44,
+      "label": "Partnership",
+      "group": "ORG"
+    },
+    {
+      "id": 45,
+      "label": "Corporation",
+      "group": "ORG"
+    },
+    {
+      "id": 46,
+      "label": "Franchise Model",
+      "group": "ORG"
+    },
+    {
+      "id": 47,
+      "label": "Social Enterprise",
+      "group": "ORG"
+    },
+    {
+      "id": 48,
+      "label": "Multinational Enterprise",
+      "group": "ORG"
+    },
+    {
+      "id": 49,
+      "label": "Public Sector Organization",
+      "group": "ORG"
+    },
+    {
+      "id": 50,
+      "label": "Private Sector Organization",
+      "group": "ORG"
+    },
+    {
+      "id": 51,
+      "label": "Corporate Governance",
+      "group": "ORG"
+    },
+    {
+      "id": 52,
+      "label": "Board Of Directors",
+      "group": "ORG"
+    },
+    {
+      "id": 53,
+      "label": "Shareholder Value",
+      "group": "ORG"
+    },
+    {
+      "id": 54,
+      "label": "Stakeholder Conflict",
+      "group": "ORG"
+    },
+    {
+      "id": 55,
+      "label": "Strategic Analysis",
+      "group": "STRAT"
+    },
+    {
+      "id": 56,
+      "label": "Competitive Advantage",
+      "group": "STRAT"
+    },
+    {
+      "id": 57,
+      "label": "SWOT Analysis",
+      "group": "STRAT"
+    },
+    {
+      "id": 58,
+      "label": "Ansoff Matrix",
+      "group": "STRAT"
+    },
+    {
+      "id": 59,
+      "label": "Porters Five Forces",
+      "group": "STRAT"
+    },
+    {
+      "id": 60,
+      "label": "Growth Strategy",
+      "group": "STRAT"
+    },
+    {
+      "id": 61,
+      "label": "Internal Growth",
+      "group": "STRAT"
+    },
+    {
+      "id": 62,
+      "label": "External Growth",
+      "group": "STRAT"
+    },
+    {
+      "id": 63,
+      "label": "Merger",
+      "group": "STRAT"
+    },
+    {
+      "id": 64,
+      "label": "Acquisition",
+      "group": "STRAT"
+    },
+    {
+      "id": 65,
+      "label": "Joint Venture",
+      "group": "STRAT"
+    },
+    {
+      "id": 66,
+      "label": "Strategic Alliance",
+      "group": "STRAT"
+    },
+    {
+      "id": 67,
+      "label": "Economies Of Scale",
+      "group": "STRAT"
+    },
+    {
+      "id": 68,
+      "label": "Diseconomies Of Scale",
+      "group": "STRAT"
+    },
+    {
+      "id": 69,
+      "label": "Synergy",
+      "group": "STRAT"
+    },
+    {
+      "id": 70,
+      "label": "Decision Tree",
+      "group": "STRAT"
+    },
+    {
+      "id": 71,
+      "label": "Sensitivity Analysis",
+      "group": "STRAT"
+    },
+    {
+      "id": 72,
+      "label": "Strategic Positioning",
+      "group": "STRAT"
+    },
+    {
+      "id": 73,
+      "label": "Organizational Structure",
+      "group": "HRM"
+    },
+    {
+      "id": 74,
+      "label": "Hierarchy",
+      "group": "HRM"
+    },
+    {
+      "id": 75,
+      "label": "Flat Structure",
+      "group": "HRM"
+    },
+    {
+      "id": 76,
+      "label": "Matrix Structure",
+      "group": "HRM"
+    },
+    {
+      "id": 77,
+      "label": "Centralization",
+      "group": "HRM"
+    },
+    {
+      "id": 78,
+      "label": "Decentralization",
+      "group": "HRM"
+    },
+    {
+      "id": 79,
+      "label": "Span Of Control",
+      "group": "HRM"
+    },
+    {
+      "id": 80,
+      "label": "Delegation",
+      "group": "HRM"
+    },
+    {
+      "id": 81,
+      "label": "Leadership Style",
+      "group": "HRM"
+    },
+    {
+      "id": 82,
+      "label": "Management Functions",
+      "group": "HRM"
+    },
+    {
+      "id": 83,
+      "label": "Motivation Theory",
+      "group": "HRM"
+    },
+    {
+      "id": 84,
+      "label": "Maslows Hierarchy",
+      "group": "HRM"
+    },
+    {
+      "id": 85,
+      "label": "Herzbergs Theory",
+      "group": "HRM"
+    },
+    {
+      "id": 86,
+      "label": "McGregors Theory X Y",
+      "group": "HRM"
+    },
+    {
+      "id": 87,
+      "label": "Communication Flow",
+      "group": "HRM"
+    },
+    {
+      "id": 88,
+      "label": "Collective Bargaining",
+      "group": "HRM"
+    },
+    {
+      "id": 89,
+      "label": "Performance Appraisal",
+      "group": "HRM"
+    },
+    {
+      "id": 90,
+      "label": "Workforce Planning",
+      "group": "HRM"
+    },
+    {
+      "id": 91,
+      "label": "Sources Of Finance",
+      "group": "FINA"
+    },
+    {
+      "id": 92,
+      "label": "Equity Finance",
+      "group": "FINA"
+    },
+    {
+      "id": 93,
+      "label": "Debt Finance",
+      "group": "FINA"
+    },
+    {
+      "id": 94,
+      "label": "Venture Capital",
+      "group": "FINA"
+    },
+    {
+      "id": 95,
+      "label": "Fixed Costs",
+      "group": "FINA"
+    },
+    {
+      "id": 96,
+      "label": "Variable Costs",
+      "group": "FINA"
+    },
+    {
+      "id": 97,
+      "label": "Contribution",
+      "group": "FINA"
+    },
+    {
+      "id": 98,
+      "label": "Break Even Analysis",
+      "group": "FINA"
+    },
+    {
+      "id": 99,
+      "label": "Income Statement",
+      "group": "FINA"
+    },
+    {
+      "id": 100,
+      "label": "Balance Sheet",
+      "group": "FINA"
+    },
+    {
+      "id": 101,
+      "label": "Cash Flow Statement",
+      "group": "FINA"
+    },
+    {
+      "id": 102,
+      "label": "Working Capital",
+      "group": "FINA"
+    },
+    {
+      "id": 103,
+      "label": "Liquidity Ratio",
+      "group": "FINA"
+    },
+    {
+      "id": 104,
+      "label": "Profitability Ratio",
+      "group": "FINA"
+    },
+    {
+      "id": 105,
+      "label": "Efficiency Ratio",
+      "group": "FINA"
+    },
+    {
+      "id": 106,
+      "label": "Cash Budget",
+      "group": "FINA"
+    },
+    {
+      "id": 107,
+      "label": "Payback Period",
+      "group": "FINA"
+    },
+    {
+      "id": 108,
+      "label": "Net Present Value",
+      "group": "FINA"
+    },
+    {
+      "id": 109,
+      "label": "Market Orientation",
+      "group": "MKTG"
+    },
+    {
+      "id": 110,
+      "label": "Product Orientation",
+      "group": "MKTG"
+    },
+    {
+      "id": 111,
+      "label": "Customer Orientation",
+      "group": "MKTG"
+    },
+    {
+      "id": 112,
+      "label": "Market Research",
+      "group": "MKTG"
+    },
+    {
+      "id": 113,
+      "label": "Primary Research",
+      "group": "MKTG"
+    },
+    {
+      "id": 114,
+      "label": "Secondary Research",
+      "group": "MKTG"
+    },
+    {
+      "id": 115,
+      "label": "Market Segmentation",
+      "group": "MKTG"
+    },
+    {
+      "id": 116,
+      "label": "Target Market",
+      "group": "MKTG"
+    },
+    {
+      "id": 117,
+      "label": "Positioning",
+      "group": "MKTG"
+    },
+    {
+      "id": 118,
+      "label": "Marketing Objectives",
+      "group": "MKTG"
+    },
+    {
+      "id": 119,
+      "label": "Product Strategy",
+      "group": "MKTG"
+    },
+    {
+      "id": 120,
+      "label": "Pricing Strategy",
+      "group": "MKTG"
+    },
+    {
+      "id": 121,
+      "label": "Place Strategy",
+      "group": "MKTG"
+    },
+    {
+      "id": 122,
+      "label": "Promotion Strategy",
+      "group": "MKTG"
+    },
+    {
+      "id": 123,
+      "label": "Brand Identity",
+      "group": "MKTG"
+    },
+    {
+      "id": 124,
+      "label": "Digital Marketing",
+      "group": "MKTG"
+    },
+    {
+      "id": 125,
+      "label": "Omnichannel Strategy",
+      "group": "MKTG"
+    },
+    {
+      "id": 126,
+      "label": "International Marketing",
+      "group": "MKTG"
+    },
+    {
+      "id": 127,
+      "label": "Operations Management",
+      "group": "OPS"
+    },
+    {
+      "id": 128,
+      "label": "Job Production",
+      "group": "OPS"
+    },
+    {
+      "id": 129,
+      "label": "Batch Production",
+      "group": "OPS"
+    },
+    {
+      "id": 130,
+      "label": "Flow Production",
+      "group": "OPS"
+    },
+    {
+      "id": 131,
+      "label": "Lean Production",
+      "group": "OPS"
+    },
+    {
+      "id": 132,
+      "label": "Mass Customization",
+      "group": "OPS"
+    },
+    {
+      "id": 133,
+      "label": "Quality Assurance",
+      "group": "OPS"
+    },
+    {
+      "id": 134,
+      "label": "Quality Control",
+      "group": "OPS"
+    },
+    {
+      "id": 135,
+      "label": "Total Quality Management",
+      "group": "OPS"
+    },
+    {
+      "id": 136,
+      "label": "Kaizen",
+      "group": "OPS"
+    },
+    {
+      "id": 137,
+      "label": "Benchmarking",
+      "group": "OPS"
+    },
+    {
+      "id": 138,
+      "label": "Location Decision",
+      "group": "OPS"
+    },
+    {
+      "id": 139,
+      "label": "Supply Chain",
+      "group": "OPS"
+    },
+    {
+      "id": 140,
+      "label": "Inventory Management",
+      "group": "OPS"
+    },
+    {
+      "id": 141,
+      "label": "Buffer Stock",
+      "group": "OPS"
+    },
+    {
+      "id": 142,
+      "label": "Just In Time",
+      "group": "OPS"
+    },
+    {
+      "id": 143,
+      "label": "Business Continuity",
+      "group": "OPS"
+    },
+    {
+      "id": 144,
+      "label": "Contingency Planning",
+      "group": "OPS"
+    },
+    {
+      "id": 145,
+      "label": "Data Interpretation",
+      "group": "DATA"
+    },
+    {
+      "id": 146,
+      "label": "Descriptive Statistics",
+      "group": "DATA"
+    },
+    {
+      "id": 147,
+      "label": "Time Series",
+      "group": "DATA"
+    },
+    {
+      "id": 148,
+      "label": "Moving Average",
+      "group": "DATA"
+    },
+    {
+      "id": 149,
+      "label": "Trend Analysis",
+      "group": "DATA"
+    },
+    {
+      "id": 150,
+      "label": "Sales Forecasting",
+      "group": "DATA"
+    },
+    {
+      "id": 151,
+      "label": "Regression Analysis",
+      "group": "DATA"
+    },
+    {
+      "id": 152,
+      "label": "Correlation",
+      "group": "DATA"
+    },
+    {
+      "id": 153,
+      "label": "Ratio Analysis",
+      "group": "DATA"
+    },
+    {
+      "id": 154,
+      "label": "Variance Analysis",
+      "group": "DATA"
+    },
+    {
+      "id": 155,
+      "label": "Decision Criteria",
+      "group": "DATA"
+    },
+    {
+      "id": 156,
+      "label": "Cost Benefit Analysis",
+      "group": "DATA"
+    },
+    {
+      "id": 157,
+      "label": "Forecast Reliability",
+      "group": "DATA"
+    },
+    {
+      "id": 158,
+      "label": "Scenario Comparison",
+      "group": "DATA"
+    },
+    {
+      "id": 159,
+      "label": "Quantitative Assumption",
+      "group": "DATA"
+    },
+    {
+      "id": 160,
+      "label": "Financial Modeling",
+      "group": "DATA"
+    },
+    {
+      "id": 161,
+      "label": "Operational Metrics",
+      "group": "DATA"
+    },
+    {
+      "id": 162,
+      "label": "Dashboard Reporting",
+      "group": "DATA"
+    },
+    {
+      "id": 163,
+      "label": "Ethical Dilemma",
+      "group": "ETHC"
+    },
+    {
+      "id": 164,
+      "label": "Corporate Responsibility",
+      "group": "ETHC"
+    },
+    {
+      "id": 165,
+      "label": "Sustainability",
+      "group": "ETHC"
+    },
+    {
+      "id": 166,
+      "label": "Triple Bottom Line",
+      "group": "ETHC"
+    },
+    {
+      "id": 167,
+      "label": "Environmental Social Governance",
+      "group": "ETHC"
+    },
+    {
+      "id": 168,
+      "label": "Business Ethics",
+      "group": "ETHC"
+    },
+    {
+      "id": 169,
+      "label": "Governance Policy",
+      "group": "ETHC"
+    },
+    {
+      "id": 170,
+      "label": "Stakeholder Impact",
+      "group": "ETHC"
+    },
+    {
+      "id": 171,
+      "label": "Reputation Risk",
+      "group": "ETHC"
+    },
+    {
+      "id": 172,
+      "label": "Compliance Culture",
+      "group": "ETHC"
+    },
+    {
+      "id": 173,
+      "label": "Whistleblowing",
+      "group": "ETHC"
+    },
+    {
+      "id": 174,
+      "label": "Fair Trade",
+      "group": "ETHC"
+    },
+    {
+      "id": 175,
+      "label": "Circular Economy",
+      "group": "ETHC"
+    },
+    {
+      "id": 176,
+      "label": "Carbon Footprint",
+      "group": "ETHC"
+    },
+    {
+      "id": 177,
+      "label": "Diversity Inclusion",
+      "group": "ETHC"
+    },
+    {
+      "id": 178,
+      "label": "Responsible Sourcing",
+      "group": "ETHC"
+    },
+    {
+      "id": 179,
+      "label": "Social Impact",
+      "group": "ETHC"
+    },
+    {
+      "id": 180,
+      "label": "Ethical Decision Framework",
+      "group": "ETHC"
+    },
+    {
+      "id": 181,
+      "label": "Globalization",
+      "group": "GLOB"
+    },
+    {
+      "id": 182,
+      "label": "International Trade",
+      "group": "GLOB"
+    },
+    {
+      "id": 183,
+      "label": "Trade Bloc",
+      "group": "GLOB"
+    },
+    {
+      "id": 184,
+      "label": "Exchange Risk",
+      "group": "GLOB"
+    },
+    {
+      "id": 185,
+      "label": "Cross Cultural Management",
+      "group": "GLOB"
+    },
+    {
+      "id": 186,
+      "label": "Localization",
+      "group": "GLOB"
+    },
+    {
+      "id": 187,
+      "label": "Global Branding",
+      "group": "GLOB"
+    },
+    {
+      "id": 188,
+      "label": "Market Entry",
+      "group": "GLOB"
+    },
+    {
+      "id": 189,
+      "label": "Exporting",
+      "group": "GLOB"
+    },
+    {
+      "id": 190,
+      "label": "Licensing",
+      "group": "GLOB"
+    },
+    {
+      "id": 191,
+      "label": "Foreign Direct Investment",
+      "group": "GLOB"
+    },
+    {
+      "id": 192,
+      "label": "Offshoring",
+      "group": "GLOB"
+    },
+    {
+      "id": 193,
+      "label": "Outsourcing",
+      "group": "GLOB"
+    },
+    {
+      "id": 194,
+      "label": "Global Supply Chain",
+      "group": "GLOB"
+    },
+    {
+      "id": 195,
+      "label": "Geopolitical Risk",
+      "group": "GLOB"
+    },
+    {
+      "id": 196,
+      "label": "Tariff Barrier",
+      "group": "GLOB"
+    },
+    {
+      "id": 197,
+      "label": "Labor Standards",
+      "group": "GLOB"
+    },
+    {
+      "id": 198,
+      "label": "Global Competition",
+      "group": "GLOB"
+    },
+    {
+      "id": 199,
+      "label": "Case Study Analysis",
+      "group": "IA"
+    },
+    {
+      "id": 200,
+      "label": "Evidence Based Judgment",
+      "group": "IA"
+    },
+    {
+      "id": 201,
+      "label": "Research Question",
+      "group": "IA"
+    },
+    {
+      "id": 202,
+      "label": "Primary Data Collection",
+      "group": "IA"
+    },
+    {
+      "id": 203,
+      "label": "Secondary Data Review",
+      "group": "IA"
+    },
+    {
+      "id": 204,
+      "label": "Sampling Method",
+      "group": "IA"
+    },
+    {
+      "id": 205,
+      "label": "Questionnaire Design",
+      "group": "IA"
+    },
+    {
+      "id": 206,
+      "label": "Interview Protocol",
+      "group": "IA"
+    },
+    {
+      "id": 207,
+      "label": "Data Reliability",
+      "group": "IA"
+    },
+    {
+      "id": 208,
+      "label": "Data Validity",
+      "group": "IA"
+    },
+    {
+      "id": 209,
+      "label": "Research Ethics",
+      "group": "IA"
+    },
+    {
+      "id": 210,
+      "label": "Internal Assessment",
+      "group": "IA"
+    },
+    {
+      "id": 211,
+      "label": "Business Recommendation",
+      "group": "IA"
+    },
+    {
+      "id": 212,
+      "label": "Implementation Plan",
+      "group": "IA"
+    },
+    {
+      "id": 213,
+      "label": "Evaluation Criteria",
+      "group": "IA"
+    },
+    {
+      "id": 214,
+      "label": "Reflective Conclusion",
+      "group": "IA"
+    },
+    {
+      "id": 215,
+      "label": "Strategic Justification",
+      "group": "IA"
+    },
+    {
+      "id": 216,
+      "label": "Presentation Of Findings",
+      "group": "IA"
+    }
+  ],
+  "edges": [
+    {
+      "from": 4,
+      "to": 3
+    },
+    {
+      "from": 5,
+      "to": 2
+    },
+    {
+      "from": 6,
+      "to": 1
+    },
+    {
+      "from": 6,
+      "to": 5
+    },
+    {
+      "from": 7,
+      "to": 5
+    },
+    {
+      "from": 8,
+      "to": 6
+    },
+    {
+      "from": 8,
+      "to": 7
+    },
+    {
+      "from": 9,
+      "to": 5
+    },
+    {
+      "from": 10,
+      "to": 5
+    },
+    {
+      "from": 11,
+      "to": 9
+    },
+    {
+      "from": 11,
+      "to": 10
+    },
+    {
+      "from": 12,
+      "to": 9
+    },
+    {
+      "from": 12,
+      "to": 10
+    },
+    {
+      "from": 13,
+      "to": 1
+    },
+    {
+      "from": 14,
+      "to": 2
+    },
+    {
+      "from": 14,
+      "to": 5
+    },
+    {
+      "from": 15,
+      "to": 14
+    },
+    {
+      "from": 16,
+      "to": 4
+    },
+    {
+      "from": 16,
+      "to": 15
+    },
+    {
+      "from": 17,
+      "to": 4
+    },
+    {
+      "from": 17,
+      "to": 16
+    },
+    {
+      "from": 18,
+      "to": 10
+    },
+    {
+      "from": 18,
+      "to": 16
+    },
+    {
+      "from": 19,
+      "to": 14
+    },
+    {
+      "from": 19,
+      "to": 13
+    },
+    {
+      "from": 20,
+      "to": 14
+    },
+    {
+      "from": 20,
+      "to": 15
+    },
+    {
+      "from": 21,
+      "to": 17
+    },
+    {
+      "from": 22,
+      "to": 20
+    },
+    {
+      "from": 23,
+      "to": 22
+    },
+    {
+      "from": 24,
+      "to": 22
+    },
+    {
+      "from": 25,
+      "to": 22
+    },
+    {
+      "from": 26,
+      "to": 21
+    },
+    {
+      "from": 27,
+      "to": 26
+    },
+    {
+      "from": 28,
+      "to": 20
+    },
+    {
+      "from": 29,
+      "to": 20
+    },
+    {
+      "from": 30,
+      "to": 21
+    },
+    {
+      "from": 31,
+      "to": 21
+    },
+    {
+      "from": 31,
+      "to": 16
+    },
+    {
+      "from": 32,
+      "to": 19
+    },
+    {
+      "from": 32,
+      "to": 20
+    },
+    {
+      "from": 33,
+      "to": 32
+    },
+    {
+      "from": 33,
+      "to": 15
+    },
+    {
+      "from": 34,
+      "to": 14
+    },
+    {
+      "from": 34,
+      "to": 22
+    },
+    {
+      "from": 35,
+      "to": 33
+    },
+    {
+      "from": 36,
+      "to": 33
+    },
+    {
+      "from": 36,
+      "to": 35
+    },
+    {
+      "from": 37,
+      "to": 1
+    },
+    {
+      "from": 37,
+      "to": 4
+    },
+    {
+      "from": 38,
+      "to": 37
+    },
+    {
+      "from": 38,
+      "to": 17
+    },
+    {
+      "from": 39,
+      "to": 1
+    },
+    {
+      "from": 39,
+      "to": 13
+    },
+    {
+      "from": 40,
+      "to": 39
+    },
+    {
+      "from": 41,
+      "to": 39
+    },
+    {
+      "from": 42,
+      "to": 39
+    },
+    {
+      "from": 43,
+      "to": 42
+    },
+    {
+      "from": 44,
+      "to": 42
+    },
+    {
+      "from": 45,
+      "to": 42
+    },
+    {
+      "from": 46,
+      "to": 42
+    },
+    {
+      "from": 47,
+      "to": 42
+    },
+    {
+      "from": 47,
+      "to": 13
+    },
+    {
+      "from": 48,
+      "to": 45
+    },
+    {
+      "from": 48,
+      "to": 33
+    },
+    {
+      "from": 49,
+      "to": 42
+    },
+    {
+      "from": 50,
+      "to": 42
+    },
+    {
+      "from": 51,
+      "to": 13
+    },
+    {
+      "from": 51,
+      "to": 45
+    },
+    {
+      "from": 52,
+      "to": 51
+    },
+    {
+      "from": 53,
+      "to": 45
+    },
+    {
+      "from": 53,
+      "to": 11
+    },
+    {
+      "from": 54,
+      "to": 13
+    },
+    {
+      "from": 54,
+      "to": 51
+    },
+    {
+      "from": 55,
+      "to": 17
+    },
+    {
+      "from": 55,
+      "to": 21
+    },
+    {
+      "from": 56,
+      "to": 6
+    },
+    {
+      "from": 56,
+      "to": 15
+    },
+    {
+      "from": 57,
+      "to": 55
+    },
+    {
+      "from": 57,
+      "to": 21
+    },
+    {
+      "from": 58,
+      "to": 55
+    },
+    {
+      "from": 58,
+      "to": 14
+    },
+    {
+      "from": 59,
+      "to": 55
+    },
+    {
+      "from": 59,
+      "to": 33
+    },
+    {
+      "from": 60,
+      "to": 55
+    },
+    {
+      "from": 60,
+      "to": 39
+    },
+    {
+      "from": 61,
+      "to": 60
+    },
+    {
+      "from": 62,
+      "to": 60
+    },
+    {
+      "from": 63,
+      "to": 62
+    },
+    {
+      "from": 64,
+      "to": 62
+    },
+    {
+      "from": 65,
+      "to": 62
+    },
+    {
+      "from": 66,
+      "to": 62
+    },
+    {
+      "from": 67,
+      "to": 62
+    },
+    {
+      "from": 67,
+      "to": 10
+    },
+    {
+      "from": 68,
+      "to": 67
+    },
+    {
+      "from": 69,
+      "to": 62
+    },
+    {
+      "from": 69,
+      "to": 68
+    },
+    {
+      "from": 70,
+      "to": 55
+    },
+    {
+      "from": 70,
+      "to": 16
+    },
+    {
+      "from": 71,
+      "to": 70
+    },
+    {
+      "from": 71,
+      "to": 60
+    },
+    {
+      "from": 72,
+      "to": 56
+    },
+    {
+      "from": 72,
+      "to": 59
+    },
+    {
+      "from": 73,
+      "to": 42
+    },
+    {
+      "from": 73,
+      "to": 13
+    },
+    {
+      "from": 74,
+      "to": 73
+    },
+    {
+      "from": 75,
+      "to": 73
+    },
+    {
+      "from": 76,
+      "to": 73
+    },
+    {
+      "from": 77,
+      "to": 73
+    },
+    {
+      "from": 77,
+      "to": 17
+    },
+    {
+      "from": 78,
+      "to": 73
+    },
+    {
+      "from": 78,
+      "to": 17
+    },
+    {
+      "from": 79,
+      "to": 73
+    },
+    {
+      "from": 80,
+      "to": 79
+    },
+    {
+      "from": 80,
+      "to": 17
+    },
+    {
+      "from": 81,
+      "to": 73
+    },
+    {
+      "from": 81,
+      "to": 17
+    },
+    {
+      "from": 82,
+      "to": 81
+    },
+    {
+      "from": 83,
+      "to": 81
+    },
+    {
+      "from": 83,
+      "to": 13
+    },
+    {
+      "from": 84,
+      "to": 83
+    },
+    {
+      "from": 85,
+      "to": 83
+    },
+    {
+      "from": 86,
+      "to": 83
+    },
+    {
+      "from": 87,
+      "to": 73
+    },
+    {
+      "from": 87,
+      "to": 81
+    },
+    {
+      "from": 88,
+      "to": 87
+    },
+    {
+      "from": 88,
+      "to": 13
+    },
+    {
+      "from": 89,
+      "to": 83
+    },
+    {
+      "from": 89,
+      "to": 87
+    },
+    {
+      "from": 90,
+      "to": 89
+    },
+    {
+      "from": 90,
+      "to": 73
+    },
+    {
+      "from": 91,
+      "to": 1
+    },
+    {
+      "from": 91,
+      "to": 16
+    },
+    {
+      "from": 92,
+      "to": 91
+    },
+    {
+      "from": 93,
+      "to": 91
+    },
+    {
+      "from": 94,
+      "to": 91
+    },
+    {
+      "from": 94,
+      "to": 60
+    },
+    {
+      "from": 95,
+      "to": 10
+    },
+    {
+      "from": 96,
+      "to": 10
+    },
+    {
+      "from": 97,
+      "to": 95
+    },
+    {
+      "from": 97,
+      "to": 96
+    },
+    {
+      "from": 98,
+      "to": 95
+    },
+    {
+      "from": 98,
+      "to": 96
+    },
+    {
+      "from": 98,
+      "to": 9
+    },
+    {
+      "from": 99,
+      "to": 9
+    },
+    {
+      "from": 99,
+      "to": 10
+    },
+    {
+      "from": 99,
+      "to": 11
+    },
+    {
+      "from": 100,
+      "to": 12
+    },
+    {
+      "from": 100,
+      "to": 11
+    },
+    {
+      "from": 101,
+      "to": 12
+    },
+    {
+      "from": 102,
+      "to": 100
+    },
+    {
+      "from": 102,
+      "to": 101
+    },
+    {
+      "from": 103,
+      "to": 100
+    },
+    {
+      "from": 103,
+      "to": 102
+    },
+    {
+      "from": 104,
+      "to": 99
+    },
+    {
+      "from": 104,
+      "to": 100
+    },
+    {
+      "from": 105,
+      "to": 99
+    },
+    {
+      "from": 105,
+      "to": 100
+    },
+    {
+      "from": 106,
+      "to": 101
+    },
+    {
+      "from": 106,
+      "to": 17
+    },
+    {
+      "from": 107,
+      "to": 106
+    },
+    {
+      "from": 107,
+      "to": 16
+    },
+    {
+      "from": 108,
+      "to": 101
+    },
+    {
+      "from": 108,
+      "to": 17
+    },
+    {
+      "from": 108,
+      "to": 107
+    },
+    {
+      "from": 109,
+      "to": 14
+    },
+    {
+      "from": 109,
+      "to": 13
+    },
+    {
+      "from": 110,
+      "to": 6
+    },
+    {
+      "from": 111,
+      "to": 109
+    },
+    {
+      "from": 111,
+      "to": 13
+    },
+    {
+      "from": 112,
+      "to": 17
+    },
+    {
+      "from": 112,
+      "to": 14
+    },
+    {
+      "from": 113,
+      "to": 112
+    },
+    {
+      "from": 114,
+      "to": 112
+    },
+    {
+      "from": 115,
+      "to": 112
+    },
+    {
+      "from": 115,
+      "to": 14
+    },
+    {
+      "from": 116,
+      "to": 115
+    },
+    {
+      "from": 117,
+      "to": 116
+    },
+    {
+      "from": 117,
+      "to": 110
+    },
+    {
+      "from": 118,
+      "to": 109
+    },
+    {
+      "from": 118,
+      "to": 1
+    },
+    {
+      "from": 119,
+      "to": 118
+    },
+    {
+      "from": 119,
+      "to": 117
+    },
+    {
+      "from": 120,
+      "to": 118
+    },
+    {
+      "from": 120,
+      "to": 56
+    },
+    {
+      "from": 121,
+      "to": 118
+    },
+    {
+      "from": 122,
+      "to": 118
+    },
+    {
+      "from": 122,
+      "to": 119
+    },
+    {
+      "from": 123,
+      "to": 117
+    },
+    {
+      "from": 123,
+      "to": 122
+    },
+    {
+      "from": 124,
+      "to": 112
+    },
+    {
+      "from": 124,
+      "to": 122
+    },
+    {
+      "from": 125,
+      "to": 124
+    },
+    {
+      "from": 125,
+      "to": 121
+    },
+    {
+      "from": 126,
+      "to": 124
+    },
+    {
+      "from": 126,
+      "to": 123
+    },
+    {
+      "from": 127,
+      "to": 7
+    },
+    {
+      "from": 127,
+      "to": 17
+    },
+    {
+      "from": 128,
+      "to": 127
+    },
+    {
+      "from": 129,
+      "to": 127
+    },
+    {
+      "from": 130,
+      "to": 127
+    },
+    {
+      "from": 131,
+      "to": 130
+    },
+    {
+      "from": 131,
+      "to": 10
+    },
+    {
+      "from": 132,
+      "to": 130
+    },
+    {
+      "from": 132,
+      "to": 14
+    },
+    {
+      "from": 133,
+      "to": 127
+    },
+    {
+      "from": 133,
+      "to": 13
+    },
+    {
+      "from": 134,
+      "to": 127
+    },
+    {
+      "from": 134,
+      "to": 13
+    },
+    {
+      "from": 135,
+      "to": 133
+    },
+    {
+      "from": 135,
+      "to": 134
+    },
+    {
+      "from": 136,
+      "to": 135
+    },
+    {
+      "from": 137,
+      "to": 133
+    },
+    {
+      "from": 137,
+      "to": 15
+    },
+    {
+      "from": 138,
+      "to": 127
+    },
+    {
+      "from": 138,
+      "to": 20
+    },
+    {
+      "from": 139,
+      "to": 138
+    },
+    {
+      "from": 139,
+      "to": 14
+    },
+    {
+      "from": 140,
+      "to": 139
+    },
+    {
+      "from": 140,
+      "to": 10
+    },
+    {
+      "from": 141,
+      "to": 140
+    },
+    {
+      "from": 142,
+      "to": 140
+    },
+    {
+      "from": 142,
+      "to": 141
+    },
+    {
+      "from": 143,
+      "to": 139
+    },
+    {
+      "from": 143,
+      "to": 16
+    },
+    {
+      "from": 144,
+      "to": 143
+    },
+    {
+      "from": 144,
+      "to": 16
+    },
+    {
+      "from": 145,
+      "to": 17
+    },
+    {
+      "from": 146,
+      "to": 145
+    },
+    {
+      "from": 147,
+      "to": 145
+    },
+    {
+      "from": 148,
+      "to": 147
+    },
+    {
+      "from": 149,
+      "to": 147
+    },
+    {
+      "from": 149,
+      "to": 148
+    },
+    {
+      "from": 150,
+      "to": 149
+    },
+    {
+      "from": 150,
+      "to": 112
+    },
+    {
+      "from": 151,
+      "to": 145
+    },
+    {
+      "from": 151,
+      "to": 149
+    },
+    {
+      "from": 152,
+      "to": 145
+    },
+    {
+      "from": 152,
+      "to": 151
+    },
+    {
+      "from": 153,
+      "to": 99
+    },
+    {
+      "from": 153,
+      "to": 100
+    },
+    {
+      "from": 153,
+      "to": 101
+    },
+    {
+      "from": 154,
+      "to": 106
+    },
+    {
+      "from": 154,
+      "to": 145
+    },
+    {
+      "from": 155,
+      "to": 145
+    },
+    {
+      "from": 155,
+      "to": 18
+    },
+    {
+      "from": 156,
+      "to": 155
+    },
+    {
+      "from": 156,
+      "to": 108
+    },
+    {
+      "from": 157,
+      "to": 150
+    },
+    {
+      "from": 157,
+      "to": 152
+    },
+    {
+      "from": 158,
+      "to": 157
+    },
+    {
+      "from": 158,
+      "to": 70
+    },
+    {
+      "from": 159,
+      "to": 145
+    },
+    {
+      "from": 159,
+      "to": 16
+    },
+    {
+      "from": 160,
+      "to": 153
+    },
+    {
+      "from": 160,
+      "to": 154
+    },
+    {
+      "from": 161,
+      "to": 160
+    },
+    {
+      "from": 161,
+      "to": 127
+    },
+    {
+      "from": 162,
+      "to": 160
+    },
+    {
+      "from": 162,
+      "to": 161
+    },
+    {
+      "from": 163,
+      "to": 13
+    },
+    {
+      "from": 163,
+      "to": 18
+    },
+    {
+      "from": 164,
+      "to": 163
+    },
+    {
+      "from": 164,
+      "to": 51
+    },
+    {
+      "from": 165,
+      "to": 164
+    },
+    {
+      "from": 165,
+      "to": 30
+    },
+    {
+      "from": 166,
+      "to": 165
+    },
+    {
+      "from": 166,
+      "to": 39
+    },
+    {
+      "from": 167,
+      "to": 164
+    },
+    {
+      "from": 167,
+      "to": 165
+    },
+    {
+      "from": 168,
+      "to": 163
+    },
+    {
+      "from": 169,
+      "to": 168
+    },
+    {
+      "from": 169,
+      "to": 51
+    },
+    {
+      "from": 170,
+      "to": 164
+    },
+    {
+      "from": 170,
+      "to": 54
+    },
+    {
+      "from": 171,
+      "to": 170
+    },
+    {
+      "from": 171,
+      "to": 16
+    },
+    {
+      "from": 172,
+      "to": 168
+    },
+    {
+      "from": 172,
+      "to": 81
+    },
+    {
+      "from": 173,
+      "to": 172
+    },
+    {
+      "from": 173,
+      "to": 169
+    },
+    {
+      "from": 174,
+      "to": 164
+    },
+    {
+      "from": 175,
+      "to": 165
+    },
+    {
+      "from": 175,
+      "to": 139
+    },
+    {
+      "from": 176,
+      "to": 165
+    },
+    {
+      "from": 176,
+      "to": 139
+    },
+    {
+      "from": 177,
+      "to": 168
+    },
+    {
+      "from": 178,
+      "to": 174
+    },
+    {
+      "from": 179,
+      "to": 164
+    },
+    {
+      "from": 179,
+      "to": 178
+    },
+    {
+      "from": 180,
+      "to": 163
+    },
+    {
+      "from": 180,
+      "to": 17
+    },
+    {
+      "from": 180,
+      "to": 170
+    },
+    {
+      "from": 181,
+      "to": 25
+    },
+    {
+      "from": 181,
+      "to": 28
+    },
+    {
+      "from": 182,
+      "to": 181
+    },
+    {
+      "from": 182,
+      "to": 14
+    },
+    {
+      "from": 183,
+      "to": 182
+    },
+    {
+      "from": 184,
+      "to": 181
+    },
+    {
+      "from": 184,
+      "to": 25
+    },
+    {
+      "from": 185,
+      "to": 181
+    },
+    {
+      "from": 185,
+      "to": 87
+    },
+    {
+      "from": 186,
+      "to": 185
+    },
+    {
+      "from": 186,
+      "to": 116
+    },
+    {
+      "from": 187,
+      "to": 123
+    },
+    {
+      "from": 187,
+      "to": 181
+    },
+    {
+      "from": 188,
+      "to": 60
+    },
+    {
+      "from": 189,
+      "to": 188
+    },
+    {
+      "from": 190,
+      "to": 188
+    },
+    {
+      "from": 191,
+      "to": 188
+    },
+    {
+      "from": 191,
+      "to": 91
+    },
+    {
+      "from": 192,
+      "to": 182
+    },
+    {
+      "from": 192,
+      "to": 139
+    },
+    {
+      "from": 193,
+      "to": 182
+    },
+    {
+      "from": 193,
+      "to": 66
+    },
+    {
+      "from": 194,
+      "to": 182
+    },
+    {
+      "from": 194,
+      "to": 139
+    },
+    {
+      "from": 195,
+      "to": 194
+    },
+    {
+      "from": 195,
+      "to": 16
+    },
+    {
+      "from": 196,
+      "to": 182
+    },
+    {
+      "from": 196,
+      "to": 27
+    },
+    {
+      "from": 197,
+      "to": 185
+    },
+    {
+      "from": 197,
+      "to": 177
+    },
+    {
+      "from": 198,
+      "to": 181
+    },
+    {
+      "from": 198,
+      "to": 15
+    },
+    {
+      "from": 198,
+      "to": 188
+    },
+    {
+      "from": 199,
+      "to": 55
+    },
+    {
+      "from": 199,
+      "to": 17
+    },
+    {
+      "from": 200,
+      "to": 17
+    },
+    {
+      "from": 200,
+      "to": 199
+    },
+    {
+      "from": 201,
+      "to": 200
+    },
+    {
+      "from": 201,
+      "to": 112
+    },
+    {
+      "from": 202,
+      "to": 200
+    },
+    {
+      "from": 202,
+      "to": 113
+    },
+    {
+      "from": 203,
+      "to": 200
+    },
+    {
+      "from": 203,
+      "to": 114
+    },
+    {
+      "from": 204,
+      "to": 202
+    },
+    {
+      "from": 204,
+      "to": 203
+    },
+    {
+      "from": 205,
+      "to": 202
+    },
+    {
+      "from": 205,
+      "to": 204
+    },
+    {
+      "from": 206,
+      "to": 202
+    },
+    {
+      "from": 206,
+      "to": 204
+    },
+    {
+      "from": 207,
+      "to": 202
+    },
+    {
+      "from": 207,
+      "to": 157
+    },
+    {
+      "from": 208,
+      "to": 203
+    },
+    {
+      "from": 208,
+      "to": 157
+    },
+    {
+      "from": 209,
+      "to": 200
+    },
+    {
+      "from": 209,
+      "to": 180
+    },
+    {
+      "from": 210,
+      "to": 199
+    },
+    {
+      "from": 210,
+      "to": 200
+    },
+    {
+      "from": 210,
+      "to": 209
+    },
+    {
+      "from": 211,
+      "to": 210
+    },
+    {
+      "from": 211,
+      "to": 17
+    },
+    {
+      "from": 212,
+      "to": 211
+    },
+    {
+      "from": 212,
+      "to": 144
+    },
+    {
+      "from": 213,
+      "to": 211
+    },
+    {
+      "from": 213,
+      "to": 155
+    },
+    {
+      "from": 214,
+      "to": 213
+    },
+    {
+      "from": 214,
+      "to": 208
+    },
+    {
+      "from": 215,
+      "to": 211
+    },
+    {
+      "from": 215,
+      "to": 72
+    },
+    {
+      "from": 215,
+      "to": 108
+    },
+    {
+      "from": 216,
+      "to": 214
+    },
+    {
+      "from": 216,
+      "to": 215
+    }
+  ]
+}

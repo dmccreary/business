@@ -1,0 +1,2732 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A comprehensive high-school level chapter on production methods, quality systems, location choice, inventory, supply chains, and continuity planning.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/business/chapters/08-operations-quality-supply-systems/">
+      
+      
+        <link rel="prev" href="../07-marketing-customers-brand-strategy/">
+      
+      
+        <link rel="next" href="../09-quantitative-analysis-business-decisions/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Operations, Quality, and Supply Systems - Business Fundamentals</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/mascot.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#operations-quality-and-supply-systems" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Business Fundamentals" class="md-header__button md-logo" aria-label="Business Fundamentals" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Business Fundamentals
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Operations, Quality, and Supply Systems
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/business" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Business Fundamentals" class="md-nav__button md-logo" aria-label="Business Fundamentals" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Business Fundamentals
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/business" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-business-foundations/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    1. Business Foundations
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-external-environment-market-forces/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2. External Environment and Market Forces
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-organizations-ownership-governance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    3. Organizations, Ownership, and Governance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-strategy-growth-competitive-positioning/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    4. Strategy, Growth, and Competitive Positioning
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-people-leadership-organizational-performance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    5. People, Leadership, and Organizational Performance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-finance-costs-business-performance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    6. Finance, Costs, and Business Performance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-marketing-customers-brand-strategy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    7. Marketing, Customers, and Brand Strategy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    8. Operations, Quality, and Supply Systems
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    8. Operations, Quality, and Supply Systems
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-operations-deserves-attention" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Operations Deserves Attention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Roadmap
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-operations-management-and-production-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Operations Management and Production Methods
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Operations Management and Production Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#job-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Job Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#batch-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Batch Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#flow-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Flow Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choosing-the-right-production-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      Choosing the Right Production Method
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-production-and-mass-customization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lean Production and Mass Customization
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-is-about-more-than-cost-cutting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lean Is About More Than Cost Cutting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#service-operations-count-too" class="md-nav__link">
+    <span class="md-ellipsis">
+      Service Operations Count Too
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-quality-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Quality Systems
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Quality Systems">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#quality-assurance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Assurance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#total-quality-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      Total Quality Management
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kaizen" class="md-nav__link">
+    <span class="md-ellipsis">
+      Kaizen
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#benchmarking" class="md-nav__link">
+    <span class="md-ellipsis">
+      Benchmarking
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-assurance-vs-quality-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Assurance vs Quality Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#total-quality-management-as-a-culture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Total Quality Management as a Culture
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-location-decision-and-supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Location Decision and Supply Chain
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Location Decision and Supply Chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#location-decision" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Decision
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Supply Chain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-decisions-involve-tradeoffs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Decisions Involve Tradeoffs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-factors-in-more-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Factors in More Detail
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-and-competitive-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location and Competitive Position
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-inventory-management-buffer-stock-and-just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Inventory Management, Buffer Stock, and Just in Time
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Inventory Management, Buffer Stock, and Just in Time">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inventory-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      Inventory Management
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buffer-stock" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buffer Stock
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      Just in Time
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-inventory-tradeoff" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Inventory Tradeoff
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buffer-stock-vs-just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buffer Stock vs Just in Time
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-business-continuity-and-contingency-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Business Continuity and Contingency Planning
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Business Continuity and Contingency Planning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-continuity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Business Continuity
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contingency-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contingency Planning
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-vs-contingency" class="md-nav__link">
+    <span class="md-ellipsis">
+      Continuity vs Contingency
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-business-disruptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Business Disruptions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-planning-and-priorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Continuity Planning and Priorities
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-case-study-ridgeway-snacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Case Study: Ridgeway Snacks
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Case Study: Ridgeway Snacks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-quality-pressure-during-growth" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Quality Pressure During Growth
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-inventory-policy-debate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 3: Inventory Policy Debate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-from-reactive-fixes-to-process-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 4: From Reactive Fixes to Process Design
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-common-misunderstandings" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Common Misunderstandings
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Common Misunderstandings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flow-production-is-always-best-because-it-is-fast" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Flow production is always best because it is fast."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-is-the-inspectors-job" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Quality is the inspector's job."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#just-in-time-is-always-smarter-than-holding-stock" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Just in Time is always smarter than holding stock."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-cheaper-location-is-automatically-better" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A cheaper location is automatically better."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-means-staff-should-always-do-more-with-less" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Lean means staff should always do more with less."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-plans-are-only-for-giant-corporations" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Continuity plans are only for giant corporations."
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-analysis-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Analysis Toolkit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-diagram-and-table-ideas" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Diagram and Table Ideas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-applied-reflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Applied Reflection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-extended-example-comparing-two-operations-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Extended Example: Comparing Two Operations Models
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Extended Example: Comparing Two Operations Models">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-students-should-notice-in-the-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Students Should Notice in the Comparison
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-extended-case-harbor-uniforms" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Extended Case: Harbor Uniforms
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Extended Case: Harbor Uniforms">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-location-and-supply-reconsidered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Location and Supply Reconsidered
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-practice-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Practice Questions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-microsim-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. MicroSim Idea
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Wrap-Up
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-quantitative-analysis-business-decisions/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    9. Quantitative Analysis for Business Decisions
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-ethics-responsibility-sustainable-business/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    10. Ethics, Responsibility, and Sustainable Business
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-global-business-international-strategy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    11. Global Business and International Strategy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-research-internal-assessment-business-recommendations/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    12. Research, Internal Assessment, and Business Recommendations
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-operations-deserves-attention" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Operations Deserves Attention
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Roadmap
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-operations-management-and-production-methods" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Operations Management and Production Methods
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Operations Management and Production Methods">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#job-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Job Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#batch-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Batch Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#flow-production" class="md-nav__link">
+    <span class="md-ellipsis">
+      Flow Production
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#choosing-the-right-production-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      Choosing the Right Production Method
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-production-and-mass-customization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lean Production and Mass Customization
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-is-about-more-than-cost-cutting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lean Is About More Than Cost Cutting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#service-operations-count-too" class="md-nav__link">
+    <span class="md-ellipsis">
+      Service Operations Count Too
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-quality-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Quality Systems
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Quality Systems">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#quality-assurance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Assurance
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#total-quality-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      Total Quality Management
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kaizen" class="md-nav__link">
+    <span class="md-ellipsis">
+      Kaizen
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#benchmarking" class="md-nav__link">
+    <span class="md-ellipsis">
+      Benchmarking
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-assurance-vs-quality-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quality Assurance vs Quality Control
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#total-quality-management-as-a-culture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Total Quality Management as a Culture
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-location-decision-and-supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Location Decision and Supply Chain
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Location Decision and Supply Chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#location-decision" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Decision
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supply-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Supply Chain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-decisions-involve-tradeoffs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Decisions Involve Tradeoffs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-factors-in-more-detail" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location Factors in More Detail
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#location-and-competitive-position" class="md-nav__link">
+    <span class="md-ellipsis">
+      Location and Competitive Position
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-inventory-management-buffer-stock-and-just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Inventory Management, Buffer Stock, and Just in Time
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Inventory Management, Buffer Stock, and Just in Time">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inventory-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      Inventory Management
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buffer-stock" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buffer Stock
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      Just in Time
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-inventory-tradeoff" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Inventory Tradeoff
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buffer-stock-vs-just-in-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buffer Stock vs Just in Time
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-business-continuity-and-contingency-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Business Continuity and Contingency Planning
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Business Continuity and Contingency Planning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#business-continuity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Business Continuity
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contingency-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contingency Planning
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-vs-contingency" class="md-nav__link">
+    <span class="md-ellipsis">
+      Continuity vs Contingency
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-business-disruptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Common Business Disruptions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-planning-and-priorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Continuity Planning and Priorities
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-case-study-ridgeway-snacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Case Study: Ridgeway Snacks
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Case Study: Ridgeway Snacks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-quality-pressure-during-growth" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Quality Pressure During Growth
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-inventory-policy-debate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 3: Inventory Policy Debate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-from-reactive-fixes-to-process-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 4: From Reactive Fixes to Process Design
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-common-misunderstandings" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Common Misunderstandings
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Common Misunderstandings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flow-production-is-always-best-because-it-is-fast" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Flow production is always best because it is fast."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quality-is-the-inspectors-job" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Quality is the inspector's job."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#just-in-time-is-always-smarter-than-holding-stock" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Just in Time is always smarter than holding stock."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-cheaper-location-is-automatically-better" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A cheaper location is automatically better."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lean-means-staff-should-always-do-more-with-less" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Lean means staff should always do more with less."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuity-plans-are-only-for-giant-corporations" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Continuity plans are only for giant corporations."
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-analysis-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Analysis Toolkit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-diagram-and-table-ideas" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Diagram and Table Ideas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-applied-reflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Applied Reflection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-extended-example-comparing-two-operations-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Extended Example: Comparing Two Operations Models
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Extended Example: Comparing Two Operations Models">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-students-should-notice-in-the-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Students Should Notice in the Comparison
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-extended-case-harbor-uniforms" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Extended Case: Harbor Uniforms
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Extended Case: Harbor Uniforms">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-location-and-supply-reconsidered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Location and Supply Reconsidered
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-practice-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Practice Questions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-microsim-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. MicroSim Idea
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Wrap-Up
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/business/blob/main/docs/chapters/08-operations-quality-supply-systems/index.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="operations-quality-and-supply-systems">Operations, Quality, and Supply Systems<a class="headerlink" href="#operations-quality-and-supply-systems" title="Permanent link">&para;</a></h1>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<p>This chapter explains how businesses convert inputs into outputs, choose
+production methods, maintain quality, manage inventory, and keep supply systems
+stable. Operations is where strategy meets physical reality. A business can
+promise excellent value, but if production, quality, and supply systems fail,
+customers will notice quickly.</p>
+<h2 id="concepts-covered">Concepts Covered<a class="headerlink" href="#concepts-covered" title="Permanent link">&para;</a></h2>
+<p>This chapter covers the following 18 concepts from the learning graph:</p>
+<ol>
+<li>Operations Management</li>
+<li>Job Production</li>
+<li>Batch Production</li>
+<li>Flow Production</li>
+<li>Lean Production</li>
+<li>Mass Customization</li>
+<li>Quality Assurance</li>
+<li>Quality Control</li>
+<li>Total Quality Management</li>
+<li>Kaizen</li>
+<li>Benchmarking</li>
+<li>Location Decision</li>
+<li>Supply Chain</li>
+<li>Inventory Management</li>
+<li>Buffer Stock</li>
+<li>Just In Time</li>
+<li>Business Continuity</li>
+<li>Contingency Planning</li>
+</ol>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-business-foundations/">1. Business Foundations</a></li>
+<li><a href="../02-external-environment-market-forces/">2. External Environment and Market Forces</a></li>
+</ul>
+<h2 id="why-operations-deserves-attention">Why Operations Deserves Attention<a class="headerlink" href="#why-operations-deserves-attention" title="Permanent link">&para;</a></h2>
+<p>Students sometimes assume operations is the less glamorous side of business.
+That is a mistake. Operations determines whether the promised value actually
+reaches the customer in the right form, at the right time, and at a sustainable
+cost.</p>
+<p>Operations matters because it affects:</p>
+<ul>
+<li>speed</li>
+<li>reliability</li>
+<li>waste</li>
+<li>cost</li>
+<li>customer trust</li>
+<li>resilience during disruption</li>
+</ul>
+<h2 id="chapter-roadmap">Chapter Roadmap<a class="headerlink" href="#chapter-roadmap" title="Permanent link">&para;</a></h2>
+<p>This chapter develops operations in a practical sequence:</p>
+<ol>
+<li>how businesses organize production</li>
+<li>how quality is created and protected</li>
+<li>how location and supply chains shape capability</li>
+<li>how inventory decisions balance efficiency and reliability</li>
+<li>how continuity planning reduces disruption risk</li>
+</ol>
+<p>The main lesson is that operations is not just the "making stuff" part of a
+business. It is the system that turns a promise into a repeatable result.</p>
+<h2 id="1-operations-management-and-production-methods">1. Operations Management and Production Methods<a class="headerlink" href="#1-operations-management-and-production-methods" title="Permanent link">&para;</a></h2>
+<p><strong>Operations management</strong> is the planning, coordination, and control of the
+processes that turn inputs into outputs.</p>
+<p>Students can think of operations as the part of management that asks:</p>
+<ul>
+<li>what steps are required to create the product or service?</li>
+<li>where does value get added?</li>
+<li>where are delays, mistakes, or waste most likely to appear?</li>
+<li>how can the system produce quality consistently?</li>
+</ul>
+<h3 id="job-production">Job Production<a class="headerlink" href="#job-production" title="Permanent link">&para;</a></h3>
+<p><strong>Job production</strong> creates one-off or highly customized products.</p>
+<h3 id="batch-production">Batch Production<a class="headerlink" href="#batch-production" title="Permanent link">&para;</a></h3>
+<p><strong>Batch production</strong> creates groups of similar items together.</p>
+<h3 id="flow-production">Flow Production<a class="headerlink" href="#flow-production" title="Permanent link">&para;</a></h3>
+<p><strong>Flow production</strong> creates standardized output continuously or in a highly
+repetitive sequence.</p>
+<p>These methods involve tradeoffs between customization, cost, speed, and scale.</p>
+<h3 id="choosing-the-right-production-method">Choosing the Right Production Method<a class="headerlink" href="#choosing-the-right-production-method" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Production method</th>
+<th>Best fit</th>
+<th>Main tradeoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job production</td>
+<td>highly customized work</td>
+<td>slower and often more expensive</td>
+</tr>
+<tr>
+<td>Batch production</td>
+<td>moderate variety</td>
+<td>switching between batches can create downtime</td>
+</tr>
+<tr>
+<td>Flow production</td>
+<td>large-scale standardized output</td>
+<td>low flexibility</td>
+</tr>
+</tbody>
+</table>
+<p>This comparison helps students evaluate why one system fits a business better
+than another.</p>
+<h3 id="lean-production-and-mass-customization">Lean Production and Mass Customization<a class="headerlink" href="#lean-production-and-mass-customization" title="Permanent link">&para;</a></h3>
+<p><strong>Lean production</strong> aims to reduce waste and improve efficiency.<br />
+<strong>Mass customization</strong> seeks to offer tailored products at relatively efficient
+scale.</p>
+<h3 id="lean-is-about-more-than-cost-cutting">Lean Is About More Than Cost Cutting<a class="headerlink" href="#lean-is-about-more-than-cost-cutting" title="Permanent link">&para;</a></h3>
+<p>Lean production is often misunderstood as simply "do everything with less." In
+better practice, lean means identifying activities that do not add value and
+removing them thoughtfully.</p>
+<p>Possible sources of waste include:</p>
+<ul>
+<li>overproduction</li>
+<li>waiting time</li>
+<li>unnecessary movement</li>
+<li>excess inventory</li>
+<li>defects</li>
+</ul>
+<p>Mass customization becomes attractive when customers want some individuality
+but the business still needs scale efficiency.</p>
+<h3 id="service-operations-count-too">Service Operations Count Too<a class="headerlink" href="#service-operations-count-too" title="Permanent link">&para;</a></h3>
+<p>Students sometimes imagine operations only in factories. But service
+organizations have operations too.</p>
+<p>Examples:</p>
+<ul>
+<li>a café manages ingredient flow, staffing, and service time</li>
+<li>a tutoring company manages scheduling, consistency, and lesson delivery</li>
+<li>an airline manages maintenance, boarding, routing, and punctuality</li>
+</ul>
+<p>The product may be intangible, but the underlying system still needs design and
+control.</p>
+<h2 id="2-quality-systems">2. Quality Systems<a class="headerlink" href="#2-quality-systems" title="Permanent link">&para;</a></h2>
+<h3 id="quality-assurance">Quality Assurance<a class="headerlink" href="#quality-assurance" title="Permanent link">&para;</a></h3>
+<p><strong>Quality assurance</strong> focuses on preventing defects by designing quality into
+the process.</p>
+<h3 id="quality-control">Quality Control<a class="headerlink" href="#quality-control" title="Permanent link">&para;</a></h3>
+<p><strong>Quality control</strong> checks outputs and identifies defects.</p>
+<h3 id="total-quality-management">Total Quality Management<a class="headerlink" href="#total-quality-management" title="Permanent link">&para;</a></h3>
+<p><strong>Total Quality Management</strong> treats quality as an organization-wide commitment,
+not only an inspection task.</p>
+<h3 id="kaizen">Kaizen<a class="headerlink" href="#kaizen" title="Permanent link">&para;</a></h3>
+<p><strong>Kaizen</strong> refers to continuous incremental improvement.</p>
+<h3 id="benchmarking">Benchmarking<a class="headerlink" href="#benchmarking" title="Permanent link">&para;</a></h3>
+<p><strong>Benchmarking</strong> means comparing processes or performance with strong internal
+or external examples to identify improvement opportunities.</p>
+<h3 id="quality-assurance-vs-quality-control">Quality Assurance vs Quality Control<a class="headerlink" href="#quality-assurance-vs-quality-control" title="Permanent link">&para;</a></h3>
+<p>Students often confuse these two ideas.</p>
+<ul>
+<li>quality assurance is process-focused and preventative</li>
+<li>quality control is output-focused and detective</li>
+</ul>
+<p>A business usually needs both. If it only inspects at the end, it may discover
+problems too late.</p>
+<h3 id="total-quality-management-as-a-culture">Total Quality Management as a Culture<a class="headerlink" href="#total-quality-management-as-a-culture" title="Permanent link">&para;</a></h3>
+<p>TQM matters because it treats quality as everyone's responsibility rather than
+the task of one department. That changes the questions managers ask:</p>
+<ul>
+<li>Are employees trained to spot problems early?</li>
+<li>Are processes documented clearly?</li>
+<li>Do teams learn from recurring mistakes?</li>
+<li>Does leadership reward quality or only speed?</li>
+</ul>
+<p>Kaizen fits well with this approach because it encourages frequent small
+improvements rather than waiting for dramatic system redesign.</p>
+<div class="admonition mascot-welcome">
+<p class="admonition-title">Quality Is a System</p>
+<p><img src="../../img/mascot/welcome.png" class="mascot-admonition-img" alt="Quinn welcome pose">
+Let's make smart moves. Good quality is rarely the result of one heroic
+inspection at the end. It usually comes from designing the process so fewer
+mistakes happen in the first place.</p>
+</div>
+<h2 id="3-location-decision-and-supply-chain">3. Location Decision and Supply Chain<a class="headerlink" href="#3-location-decision-and-supply-chain" title="Permanent link">&para;</a></h2>
+<h3 id="location-decision">Location Decision<a class="headerlink" href="#location-decision" title="Permanent link">&para;</a></h3>
+<p>A <strong>location decision</strong> concerns where operations should be based.</p>
+<p>Factors may include:</p>
+<ul>
+<li>cost</li>
+<li>access to customers</li>
+<li>labor availability</li>
+<li>transport links</li>
+<li>regulation</li>
+</ul>
+<h3 id="supply-chain">Supply Chain<a class="headerlink" href="#supply-chain" title="Permanent link">&para;</a></h3>
+<p>A <strong>supply chain</strong> is the network of organizations and activities involved in
+moving inputs to production and outputs to customers.</p>
+<p>Strong supply chains balance cost, speed, reliability, and resilience.</p>
+<h3 id="location-decisions-involve-tradeoffs">Location Decisions Involve Tradeoffs<a class="headerlink" href="#location-decisions-involve-tradeoffs" title="Permanent link">&para;</a></h3>
+<p>A location that looks cheaper on rent may be worse overall if it creates:</p>
+<ul>
+<li>slower delivery</li>
+<li>harder recruitment</li>
+<li>weak supplier access</li>
+<li>poorer customer convenience</li>
+</ul>
+<p>Students should evaluate location through total business impact rather than one
+headline number.</p>
+<h3 id="location-factors-in-more-detail">Location Factors in More Detail<a class="headerlink" href="#location-factors-in-more-detail" title="Permanent link">&para;</a></h3>
+<p>A strong location analysis may consider:</p>
+<ul>
+<li>transport cost and delivery speed</li>
+<li>access to skilled labor</li>
+<li>closeness to suppliers</li>
+<li>tax or regulatory conditions</li>
+<li>property cost</li>
+<li>customer convenience</li>
+<li>resilience to weather or infrastructure disruption</li>
+</ul>
+<p>No location is perfect. The task is to choose the one whose tradeoffs best fit
+the strategy.</p>
+<h3 id="location-and-competitive-position">Location and Competitive Position<a class="headerlink" href="#location-and-competitive-position" title="Permanent link">&para;</a></h3>
+<p>A location decision can become part of competitive advantage. A business closer
+to customers may deliver faster. A business closer to suppliers may reduce lead
+times. A business located in a talent-rich area may maintain higher quality or
+innovation. This is why operations and strategy should be connected rather than
+treated as separate chapters in real decision-making.</p>
+<h2 id="4-inventory-management-buffer-stock-and-just-in-time">4. Inventory Management, Buffer Stock, and Just in Time<a class="headerlink" href="#4-inventory-management-buffer-stock-and-just-in-time" title="Permanent link">&para;</a></h2>
+<h3 id="inventory-management">Inventory Management<a class="headerlink" href="#inventory-management" title="Permanent link">&para;</a></h3>
+<p><strong>Inventory management</strong> is the control of stock levels so the business can meet
+demand without excessive holding cost.</p>
+<h3 id="buffer-stock">Buffer Stock<a class="headerlink" href="#buffer-stock" title="Permanent link">&para;</a></h3>
+<p><strong>Buffer stock</strong> is extra inventory kept to protect against uncertainty.</p>
+<h3 id="just-in-time">Just in Time<a class="headerlink" href="#just-in-time" title="Permanent link">&para;</a></h3>
+<p><strong>Just in Time</strong> aims to reduce inventory by receiving goods close to when they
+are needed.</p>
+<p>Buffer stock increases safety but also cost. Just in Time improves efficiency
+but can increase vulnerability if disruptions occur.</p>
+<h3 id="the-inventory-tradeoff">The Inventory Tradeoff<a class="headerlink" href="#the-inventory-tradeoff" title="Permanent link">&para;</a></h3>
+<p>Inventory decisions often involve tension between:</p>
+<ul>
+<li>holding too much stock and tying up cash</li>
+<li>holding too little stock and disappointing customers</li>
+</ul>
+<p>That is why inventory management is not just counting boxes. It is a balancing
+problem shaped by uncertainty, supply reliability, and customer expectations.</p>
+<h3 id="buffer-stock-vs-just-in-time">Buffer Stock vs Just in Time<a class="headerlink" href="#buffer-stock-vs-just-in-time" title="Permanent link">&para;</a></h3>
+<p>Students can compare these approaches more directly:</p>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Main strength</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buffer stock</td>
+<td>protection against disruption</td>
+<td>cash tied up in inventory</td>
+</tr>
+<tr>
+<td>Just in Time</td>
+<td>lower holding cost and less waste</td>
+<td>vulnerability to delay</td>
+</tr>
+</tbody>
+</table>
+<p>The best policy often depends on:</p>
+<ul>
+<li>how predictable demand is</li>
+<li>how reliable suppliers are</li>
+<li>how expensive stockouts would be</li>
+<li>how costly holding inventory is</li>
+</ul>
+<h2 id="5-business-continuity-and-contingency-planning">5. Business Continuity and Contingency Planning<a class="headerlink" href="#5-business-continuity-and-contingency-planning" title="Permanent link">&para;</a></h2>
+<h3 id="business-continuity">Business Continuity<a class="headerlink" href="#business-continuity" title="Permanent link">&para;</a></h3>
+<p><strong>Business continuity</strong> means keeping essential operations running through
+disruption.</p>
+<h3 id="contingency-planning">Contingency Planning<a class="headerlink" href="#contingency-planning" title="Permanent link">&para;</a></h3>
+<p><strong>Contingency planning</strong> means preparing specific responses for possible future
+problems.</p>
+<p>Examples:</p>
+<ul>
+<li>backup suppliers</li>
+<li>alternative production sites</li>
+<li>data backup systems</li>
+<li>emergency communication plans</li>
+</ul>
+<h3 id="continuity-vs-contingency">Continuity vs Contingency<a class="headerlink" href="#continuity-vs-contingency" title="Permanent link">&para;</a></h3>
+<p>These concepts are closely related but not identical.</p>
+<ul>
+<li>business continuity focuses on keeping critical operations running</li>
+<li>contingency planning focuses on specific response plans for possible events</li>
+</ul>
+<h3 id="common-business-disruptions">Common Business Disruptions<a class="headerlink" href="#common-business-disruptions" title="Permanent link">&para;</a></h3>
+<p>Continuity planning becomes easier to understand when students think about real
+disruptions such as:</p>
+<ul>
+<li>supplier failure</li>
+<li>severe weather</li>
+<li>cyberattack</li>
+<li>equipment breakdown</li>
+<li>transport delay</li>
+<li>sudden staff shortage</li>
+</ul>
+<p>The purpose of planning is not to predict every detail perfectly. It is to
+avoid total confusion when something goes wrong.</p>
+<h3 id="continuity-planning-and-priorities">Continuity Planning and Priorities<a class="headerlink" href="#continuity-planning-and-priorities" title="Permanent link">&para;</a></h3>
+<p>Businesses cannot protect everything equally at all times. Strong continuity
+planning therefore asks:</p>
+<ul>
+<li>which activities are most essential?</li>
+<li>which failures would stop operations first?</li>
+<li>which backup systems are affordable?</li>
+<li>which disruptions are most likely?</li>
+</ul>
+<p>This turns continuity planning into a prioritization exercise rather than a
+wish list.</p>
+<h2 id="6-case-study-ridgeway-snacks">6. Case Study: Ridgeway Snacks<a class="headerlink" href="#6-case-study-ridgeway-snacks" title="Permanent link">&para;</a></h2>
+<p><strong>Ridgeway Snacks</strong> produces school and sports-event snack packs.</p>
+<p>It begins with batch production, then shifts toward a more flow-based system as
+demand rises. Management must balance:</p>
+<ul>
+<li>lean efficiency</li>
+<li>sufficient buffer stock</li>
+<li>supplier reliability</li>
+<li>quality consistency</li>
+</ul>
+<p>After one supplier delay causes missed deliveries, the company realizes that
+its low-inventory system was efficient but fragile. It introduces contingency
+plans and secondary supply options.</p>
+<h3 id="phase-2-quality-pressure-during-growth">Phase 2: Quality Pressure During Growth<a class="headerlink" href="#phase-2-quality-pressure-during-growth" title="Permanent link">&para;</a></h3>
+<p>As Ridgeway Snacks adds more school events, it notices a rise in packaging
+mistakes and inconsistent labeling. The issue is not only staffing. It is also
+the mismatch between growing output and underdeveloped quality systems.</p>
+<p>Management responds by:</p>
+<ul>
+<li>improving quality assurance procedures</li>
+<li>introducing additional quality control checks</li>
+<li>benchmarking against a stronger regional food distributor</li>
+<li>revising training based on Kaizen-style small improvements</li>
+</ul>
+<p>The case shows that expansion often exposes hidden process weakness.</p>
+<h3 id="phase-3-inventory-policy-debate">Phase 3: Inventory Policy Debate<a class="headerlink" href="#phase-3-inventory-policy-debate" title="Permanent link">&para;</a></h3>
+<p>Ridgeway Snacks then argues internally about stock policy. One manager wants
+more buffer stock because recent delays have been painful. Another wants to
+return to leaner stock levels because waste has become expensive.</p>
+<p>The better answer is not simply "more stock" or "less stock." It depends on:</p>
+<ul>
+<li>shelf life of ingredients</li>
+<li>reliability of suppliers</li>
+<li>predictability of event demand</li>
+<li>cash available for inventory</li>
+</ul>
+<p>This is a useful example because it shows operations management as judgment
+under tradeoffs rather than formula-following.</p>
+<h3 id="phase-4-from-reactive-fixes-to-process-design">Phase 4: From Reactive Fixes to Process Design<a class="headerlink" href="#phase-4-from-reactive-fixes-to-process-design" title="Permanent link">&para;</a></h3>
+<p>Ridgeway Snacks eventually learns that reacting to each disruption one by one
+is not enough. It needs more systematic process design. Management begins
+mapping the full production and delivery process to identify:</p>
+<ul>
+<li>handoff points where errors occur</li>
+<li>delays caused by unclear communication</li>
+<li>steps that add little value</li>
+<li>bottlenecks during peak demand</li>
+</ul>
+<p>This is a turning point because the business moves from patching symptoms to
+improving the underlying system.</p>
+<div class="admonition mascot-thinking">
+<p class="admonition-title">Efficiency Without Resilience Is Fragile</p>
+<p><img src="../../img/mascot/thinking.png" class="mascot-admonition-img" alt="Quinn thinking pose">
+Spot the tradeoff. A system can look impressively efficient right up until
+the moment one supplier delay, one weather event, or one labeling mistake
+causes the whole chain to wobble.</p>
+</div>
+<h2 id="7-common-misunderstandings">7. Common Misunderstandings<a class="headerlink" href="#7-common-misunderstandings" title="Permanent link">&para;</a></h2>
+<h3 id="flow-production-is-always-best-because-it-is-fast">"Flow production is always best because it is fast."<a class="headerlink" href="#flow-production-is-always-best-because-it-is-fast" title="Permanent link">&para;</a></h3>
+<p>It is powerful for standardized output, but it is a poor fit for highly
+customized work.</p>
+<h3 id="quality-is-the-inspectors-job">"Quality is the inspector's job."<a class="headerlink" href="#quality-is-the-inspectors-job" title="Permanent link">&para;</a></h3>
+<p>Quality becomes stronger when the whole process supports it.</p>
+<h3 id="just-in-time-is-always-smarter-than-holding-stock">"Just in Time is always smarter than holding stock."<a class="headerlink" href="#just-in-time-is-always-smarter-than-holding-stock" title="Permanent link">&para;</a></h3>
+<p>JIT may improve efficiency, but it can create vulnerability when uncertainty is
+high.</p>
+<h3 id="a-cheaper-location-is-automatically-better">"A cheaper location is automatically better."<a class="headerlink" href="#a-cheaper-location-is-automatically-better" title="Permanent link">&para;</a></h3>
+<p>Location affects talent, logistics, service, and resilience, not just rent.</p>
+<h3 id="lean-means-staff-should-always-do-more-with-less">"Lean means staff should always do more with less."<a class="headerlink" href="#lean-means-staff-should-always-do-more-with-less" title="Permanent link">&para;</a></h3>
+<p>Not if the process is badly designed. Lean should remove waste, not excuse
+chaos or overload.</p>
+<h3 id="continuity-plans-are-only-for-giant-corporations">"Continuity plans are only for giant corporations."<a class="headerlink" href="#continuity-plans-are-only-for-giant-corporations" title="Permanent link">&para;</a></h3>
+<p>Small businesses may be even more vulnerable because they have fewer spare
+resources when disruption happens.</p>
+<h2 id="8-analysis-toolkit">8. Analysis Toolkit<a class="headerlink" href="#8-analysis-toolkit" title="Permanent link">&para;</a></h2>
+<ul>
+<li>What production method fits the business best?</li>
+<li>Where does waste seem to occur?</li>
+<li>Is quality being prevented, detected, or both?</li>
+<li>Which location factors matter most in this case?</li>
+<li>Is inventory policy too risky or too expensive?</li>
+<li>Where are the fragile points in the supply chain?</li>
+<li>What continuity or contingency measures are missing?</li>
+</ul>
+<h2 id="9-diagram-and-table-ideas">9. Diagram and Table Ideas<a class="headerlink" href="#9-diagram-and-table-ideas" title="Permanent link">&para;</a></h2>
+<ol>
+<li>A flowchart comparing job, batch, and flow production with example
+   industries.</li>
+<li>A two-column infographic comparing quality assurance and quality control.</li>
+<li>A decision table comparing buffer stock and Just in Time under different
+   supply conditions.</li>
+<li>A continuity map showing how one supplier failure can ripple through the
+   rest of an operation.</li>
+</ol>
+<h2 id="10-applied-reflection">10. Applied Reflection<a class="headerlink" href="#10-applied-reflection" title="Permanent link">&para;</a></h2>
+<p>Think about a business that sells food, clothing, technology, or school
+products. Write a short analysis covering:</p>
+<ul>
+<li>the likely production method</li>
+<li>one quality challenge it probably faces</li>
+<li>one supply chain vulnerability</li>
+<li>whether it would benefit more from extra buffer stock or leaner inventory</li>
+</ul>
+<h2 id="11-extended-example-comparing-two-operations-models">11. Extended Example: Comparing Two Operations Models<a class="headerlink" href="#11-extended-example-comparing-two-operations-models" title="Permanent link">&para;</a></h2>
+<p>Consider two businesses:</p>
+<ol>
+<li>a custom cake studio</li>
+<li>a bottled water producer</li>
+</ol>
+<p>The cake studio is likely to rely more on job production or small-batch work
+because customer preferences vary. The bottled water producer is likely to rely
+more on flow production because speed, consistency, and scale matter most.</p>
+<p>The comparison teaches an important lesson:</p>
+<ul>
+<li>the "best" operations model depends on what is being produced</li>
+<li>quality systems should fit the process</li>
+<li>inventory and supplier choices should match demand uncertainty</li>
+</ul>
+<p>Students who can explain this fit are doing stronger business analysis than
+students who simply define the terms.</p>
+<h3 id="what-students-should-notice-in-the-comparison">What Students Should Notice in the Comparison<a class="headerlink" href="#what-students-should-notice-in-the-comparison" title="Permanent link">&para;</a></h3>
+<p>The two-business comparison teaches at least four lessons:</p>
+<ul>
+<li>operations must fit product characteristics</li>
+<li>quality systems should fit customer expectations</li>
+<li>the best inventory policy depends on uncertainty</li>
+<li>scale changes which production method becomes efficient</li>
+</ul>
+<h2 id="12-extended-case-harbor-uniforms">12. Extended Case: Harbor Uniforms<a class="headerlink" href="#12-extended-case-harbor-uniforms" title="Permanent link">&para;</a></h2>
+<p>Harbor Uniforms supplies school teams with jerseys and training wear. At first,
+it relies on small-batch customization. As demand grows, it faces several
+operations questions at once:</p>
+<ul>
+<li>Should some production be standardized?</li>
+<li>How can quality stay consistent across many design variations?</li>
+<li>Is the current supplier network reliable enough?</li>
+<li>Should stock of common sizes be held in advance?</li>
+</ul>
+<p>Management experiments with a hybrid model:</p>
+<ul>
+<li>common base garments are produced in larger batches</li>
+<li>names and team details are customized later</li>
+<li>quality checks are placed at both preparation and finishing stages</li>
+<li>a modest buffer stock is kept for core materials</li>
+</ul>
+<p>This case illustrates how operations design often becomes more mixed and
+creative as firms grow. Businesses do not always choose one pure model. They
+often combine methods to match customer expectations and operational reality.</p>
+<h3 id="phase-2-location-and-supply-reconsidered">Phase 2: Location and Supply Reconsidered<a class="headerlink" href="#phase-2-location-and-supply-reconsidered" title="Permanent link">&para;</a></h3>
+<p>As Harbor Uniforms expands, management also revisits location. The original
+workspace was cheap, but transport delays and recruitment problems are becoming
+more serious. A new site closer to transport links may increase rent while
+reducing delivery risk and improving labor access.</p>
+<p>This is a useful reminder that operations decisions rarely happen one at a
+time. Production method, location, inventory, and quality often influence one
+another.</p>
+<h2 id="13-practice-questions">13. Practice Questions<a class="headerlink" href="#13-practice-questions" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Define operations management.</li>
+<li>Compare job, batch, and flow production.</li>
+<li>Explain lean production and mass customization.</li>
+<li>Distinguish between quality assurance and quality control.</li>
+<li>Explain the purpose of TQM and Kaizen.</li>
+<li>Describe the value of benchmarking.</li>
+<li>Explain what makes location decisions important.</li>
+<li>Describe the role of the supply chain.</li>
+<li>Compare buffer stock and Just in Time.</li>
+<li>Explain the importance of continuity and contingency planning.</li>
+</ol>
+<h2 id="14-microsim-idea">14. MicroSim Idea<a class="headerlink" href="#14-microsim-idea" title="Permanent link">&para;</a></h2>
+<p><strong>MicroSim: Supply System Balancer</strong></p>
+<p>Students adjust:</p>
+<ul>
+<li>production method</li>
+<li>quality investment</li>
+<li>stock policy</li>
+<li>supplier reliability</li>
+<li>location cost</li>
+</ul>
+<p>Outputs show likely effects on:</p>
+<ul>
+<li>speed</li>
+<li>waste</li>
+<li>stockouts</li>
+<li>quality failures</li>
+<li>resilience</li>
+</ul>
+<h2 id="15-key-takeaways">15. Key Takeaways<a class="headerlink" href="#15-key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Operations management turns business promises into real output.</li>
+<li>Production methods should fit the product and market.</li>
+<li>Quality is stronger when it is built into the process.</li>
+<li>Inventory choices balance efficiency against reliability.</li>
+<li>Supply chains need both coordination and resilience.</li>
+<li>Continuity and contingency planning reduce operational fragility.</li>
+</ul>
+<div class="admonition mascot-celebration">
+<p class="admonition-title">Reliable Systems Protect Reputation</p>
+<p><img src="../../img/mascot/celebration.png" class="mascot-admonition-img" alt="Quinn celebration pose">
+Think like a builder. Customers usually do not congratulate a business for
+having stable operations. They just expect it. That is exactly why good
+operations matter so much.</p>
+</div>
+<h2 id="chapter-wrap-up">Chapter Wrap-Up<a class="headerlink" href="#chapter-wrap-up" title="Permanent link">&para;</a></h2>
+<p>This chapter showed how operational decisions shape quality, speed, efficiency,
+and resilience. A business that wants to compete effectively must understand
+how goods and services are produced, checked, stored, and delivered. In the
+next chapter, we deepen the analytical side by studying quantitative tools for
+forecasting, comparison, and evidence-based decision-making.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../07-marketing-customers-brand-strategy/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Marketing, Customers, and Brand Strategy">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                7. Marketing, Customers, and Brand Strategy
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../09-quantitative-analysis-business-decisions/" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Quantitative Analysis for Business Decisions">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                9. Quantitative Analysis for Business Decisions
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy", "content.action.edit", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../js/extra.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+    
+  </body>
+</html>

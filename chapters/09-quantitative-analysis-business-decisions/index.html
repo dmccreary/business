@@ -1,0 +1,2699 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A comprehensive high-school level chapter on forecasting, statistics, ratios, variance analysis, scenarios, assumptions, and dashboard reporting.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/business/chapters/09-quantitative-analysis-business-decisions/">
+      
+      
+        <link rel="prev" href="../08-operations-quality-supply-systems/">
+      
+      
+        <link rel="next" href="../10-ethics-responsibility-sustainable-business/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Quantitative Analysis for Business Decisions - Business Fundamentals</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/mascot.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#quantitative-analysis-for-business-decisions" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Business Fundamentals" class="md-header__button md-logo" aria-label="Business Fundamentals" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Business Fundamentals
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Quantitative Analysis for Business Decisions
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/business" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Business Fundamentals" class="md-nav__button md-logo" aria-label="Business Fundamentals" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Business Fundamentals
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/business" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Chapters
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-business-foundations/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    1. Business Foundations
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-external-environment-market-forces/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2. External Environment and Market Forces
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-organizations-ownership-governance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    3. Organizations, Ownership, and Governance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-strategy-growth-competitive-positioning/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    4. Strategy, Growth, and Competitive Positioning
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-people-leadership-organizational-performance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    5. People, Leadership, and Organizational Performance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-finance-costs-business-performance/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    6. Finance, Costs, and Business Performance
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-marketing-customers-brand-strategy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    7. Marketing, Customers, and Brand Strategy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-operations-quality-supply-systems/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    8. Operations, Quality, and Supply Systems
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    9. Quantitative Analysis for Business Decisions
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    9. Quantitative Analysis for Business Decisions
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-quantitative-analysis-matters" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Quantitative Analysis Matters
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Roadmap
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-data-interpretation-and-descriptive-statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Data Interpretation and Descriptive Statistics
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Data Interpretation and Descriptive Statistics">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-different-measures-matter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Different Measures Matter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interpreting-data-in-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Interpreting Data in Context
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-time-series-moving-average-and-trend-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Time Series, Moving Average, and Trend Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Time Series, Moving Average, and Trend Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#time-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      Time Series
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-average" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moving Average
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trend-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trend Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seasonal-noise-vs-real-trend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Seasonal Noise vs Real Trend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#time-series-interpretation-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Time-Series Interpretation Questions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-average-as-a-smoother" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moving Average as a Smoother
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-sales-forecasting-regression-analysis-and-correlation" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Sales Forecasting, Regression Analysis, and Correlation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Sales Forecasting, Regression Analysis, and Correlation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sales-forecasting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sales Forecasting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#regression-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Regression Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Correlation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forecasting-is-an-argument-about-the-future" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forecasting Is an Argument About the Future
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation-and-caution" class="md-nav__link">
+    <span class="md-ellipsis">
+      Correlation and Caution
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#regression-as-a-decision-aid" class="md-nav__link">
+    <span class="md-ellipsis">
+      Regression as a Decision Aid
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ratio-analysis-and-variance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Ratio Analysis and Variance Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Ratio Analysis and Variance Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ratio-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ratio Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variance Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variances-lead-to-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variances Lead to Action
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#favorable-and-unfavorable-are-not-the-end" class="md-nav__link">
+    <span class="md-ellipsis">
+      Favorable and Unfavorable Are Not the End
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-decision-criteria-and-cost-benefit-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Decision Criteria and Cost-Benefit Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Decision Criteria and Cost-Benefit Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#decision-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-benefit-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cost-Benefit Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quantitative-criteria-need-qualitative-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quantitative Criteria Need Qualitative Context
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-benefit-analysis-in-real-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cost-Benefit Analysis in Real Use
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decision-criteria-depend-on-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria Depend on Purpose
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-forecast-reliability-scenario-comparison-and-quantitative-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Forecast Reliability, Scenario Comparison, and Quantitative Assumptions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Forecast Reliability, Scenario Comparison, and Quantitative Assumptions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#forecast-reliability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forecast Reliability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scenario-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario Comparison
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quantitative-assumption" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quantitative Assumption
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scenario-comparison-as-strategic-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario Comparison as Strategic Discipline
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assumptions-should-be-visible" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assumptions Should Be Visible
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-financial-modeling-operational-metrics-and-dashboard-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Financial Modeling, Operational Metrics, and Dashboard Reporting
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Financial Modeling, Operational Metrics, and Dashboard Reporting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#financial-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Financial Modeling
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#operational-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Operational Metrics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Reporting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-makes-a-dashboard-useful" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Makes a Dashboard Useful
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-overload" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Overload
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-design-for-managers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Design for Managers
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-case-study-harbor-prints" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Case Study: Harbor Prints
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Case Study: Harbor Prints">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-scenario-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Scenario Comparison
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-from-forecast-to-management-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 3: From Forecast to Management Choice
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-turning-metrics-into-a-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 4: Turning Metrics Into a Dashboard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-common-misunderstandings" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Common Misunderstandings
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Common Misunderstandings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#more-data-automatically-means-better-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      "More data automatically means better decisions."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-forecast-is-a-prediction-of-what-will-happen" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A forecast is a prediction of what will happen."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation-proves-one-thing-causes-another" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Correlation proves one thing causes another."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboards-are-useful-because-they-look-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Dashboards are useful because they look professional."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-most-precise-model-is-always-the-best-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      "The most precise model is always the best model."
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-analysis-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Analysis Toolkit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-worked-comparison-two-expansion-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Worked Comparison: Two Expansion Options
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-applied-reflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Applied Reflection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-extended-example-cafe-forecast-reliability" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Extended Example: Café Forecast Reliability
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-practice-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. Practice Questions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-microsim-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. MicroSim Idea
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      16. Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Wrap-Up
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-ethics-responsibility-sustainable-business/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    10. Ethics, Responsibility, and Sustainable Business
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-global-business-international-strategy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    11. Global Business and International Strategy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-research-internal-assessment-business-recommendations/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    12. Research, Internal Assessment, and Business Recommendations
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-quantitative-analysis-matters" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Quantitative Analysis Matters
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Roadmap
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-data-interpretation-and-descriptive-statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Data Interpretation and Descriptive Statistics
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Data Interpretation and Descriptive Statistics">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-different-measures-matter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Different Measures Matter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interpreting-data-in-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Interpreting Data in Context
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-time-series-moving-average-and-trend-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Time Series, Moving Average, and Trend Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Time Series, Moving Average, and Trend Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#time-series" class="md-nav__link">
+    <span class="md-ellipsis">
+      Time Series
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-average" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moving Average
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trend-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trend Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seasonal-noise-vs-real-trend" class="md-nav__link">
+    <span class="md-ellipsis">
+      Seasonal Noise vs Real Trend
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#time-series-interpretation-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Time-Series Interpretation Questions
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moving-average-as-a-smoother" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moving Average as a Smoother
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-sales-forecasting-regression-analysis-and-correlation" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Sales Forecasting, Regression Analysis, and Correlation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Sales Forecasting, Regression Analysis, and Correlation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sales-forecasting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sales Forecasting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#regression-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Regression Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Correlation
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forecasting-is-an-argument-about-the-future" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forecasting Is an Argument About the Future
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation-and-caution" class="md-nav__link">
+    <span class="md-ellipsis">
+      Correlation and Caution
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#regression-as-a-decision-aid" class="md-nav__link">
+    <span class="md-ellipsis">
+      Regression as a Decision Aid
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-ratio-analysis-and-variance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Ratio Analysis and Variance Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Ratio Analysis and Variance Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ratio-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ratio Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variance-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variance Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variances-lead-to-action" class="md-nav__link">
+    <span class="md-ellipsis">
+      Variances Lead to Action
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#favorable-and-unfavorable-are-not-the-end" class="md-nav__link">
+    <span class="md-ellipsis">
+      Favorable and Unfavorable Are Not the End
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-decision-criteria-and-cost-benefit-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Decision Criteria and Cost-Benefit Analysis
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Decision Criteria and Cost-Benefit Analysis">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#decision-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-benefit-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cost-Benefit Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quantitative-criteria-need-qualitative-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quantitative Criteria Need Qualitative Context
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-benefit-analysis-in-real-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cost-Benefit Analysis in Real Use
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#decision-criteria-depend-on-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Decision Criteria Depend on Purpose
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-forecast-reliability-scenario-comparison-and-quantitative-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Forecast Reliability, Scenario Comparison, and Quantitative Assumptions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Forecast Reliability, Scenario Comparison, and Quantitative Assumptions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#forecast-reliability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forecast Reliability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scenario-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario Comparison
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quantitative-assumption" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quantitative Assumption
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scenario-comparison-as-strategic-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scenario Comparison as Strategic Discipline
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assumptions-should-be-visible" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assumptions Should Be Visible
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-financial-modeling-operational-metrics-and-dashboard-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Financial Modeling, Operational Metrics, and Dashboard Reporting
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Financial Modeling, Operational Metrics, and Dashboard Reporting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#financial-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Financial Modeling
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#operational-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Operational Metrics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Reporting
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-makes-a-dashboard-useful" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Makes a Dashboard Useful
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-overload" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Overload
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboard-design-for-managers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dashboard Design for Managers
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-case-study-harbor-prints" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Case Study: Harbor Prints
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Case Study: Harbor Prints">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-scenario-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 2: Scenario Comparison
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-from-forecast-to-management-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 3: From Forecast to Management Choice
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-turning-metrics-into-a-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase 4: Turning Metrics Into a Dashboard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-common-misunderstandings" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Common Misunderstandings
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Common Misunderstandings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#more-data-automatically-means-better-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      "More data automatically means better decisions."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-forecast-is-a-prediction-of-what-will-happen" class="md-nav__link">
+    <span class="md-ellipsis">
+      "A forecast is a prediction of what will happen."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#correlation-proves-one-thing-causes-another" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Correlation proves one thing causes another."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dashboards-are-useful-because-they-look-professional" class="md-nav__link">
+    <span class="md-ellipsis">
+      "Dashboards are useful because they look professional."
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-most-precise-model-is-always-the-best-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      "The most precise model is always the best model."
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-analysis-toolkit" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Analysis Toolkit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-worked-comparison-two-expansion-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      11. Worked Comparison: Two Expansion Options
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-applied-reflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      12. Applied Reflection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-extended-example-cafe-forecast-reliability" class="md-nav__link">
+    <span class="md-ellipsis">
+      13. Extended Example: Café Forecast Reliability
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-practice-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      14. Practice Questions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-microsim-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      15. MicroSim Idea
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      16. Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chapter-wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chapter Wrap-Up
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/business/blob/main/docs/chapters/09-quantitative-analysis-business-decisions/index.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="quantitative-analysis-for-business-decisions">Quantitative Analysis for Business Decisions<a class="headerlink" href="#quantitative-analysis-for-business-decisions" title="Permanent link">&para;</a></h1>
+<h2 id="summary">Summary<a class="headerlink" href="#summary" title="Permanent link">&para;</a></h2>
+<p>This chapter strengthens students' ability to interpret data and connect
+numerical patterns to actual business decisions. Quantitative analysis is not
+about worshipping spreadsheets. It is about using numbers carefully enough to
+see what is changing, what assumptions are driving the plan, and where risk may
+be hiding.</p>
+<h2 id="concepts-covered">Concepts Covered<a class="headerlink" href="#concepts-covered" title="Permanent link">&para;</a></h2>
+<p>This chapter covers the following 18 concepts from the learning graph:</p>
+<ol>
+<li>Data Interpretation</li>
+<li>Descriptive Statistics</li>
+<li>Time Series</li>
+<li>Moving Average</li>
+<li>Trend Analysis</li>
+<li>Sales Forecasting</li>
+<li>Regression Analysis</li>
+<li>Correlation</li>
+<li>Ratio Analysis</li>
+<li>Variance Analysis</li>
+<li>Decision Criteria</li>
+<li>Cost Benefit Analysis</li>
+<li>Forecast Reliability</li>
+<li>Scenario Comparison</li>
+<li>Quantitative Assumption</li>
+<li>Financial Modeling</li>
+<li>Operational Metrics</li>
+<li>Dashboard Reporting</li>
+</ol>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<p>This chapter builds on concepts from:</p>
+<ul>
+<li><a href="../01-business-foundations/">1. Business Foundations</a></li>
+<li><a href="../04-strategy-growth-competitive-positioning/">4. Strategy, Growth, and Competitive Positioning</a></li>
+<li><a href="../06-finance-costs-business-performance/">6. Finance, Costs, and Business Performance</a></li>
+<li><a href="../07-marketing-customers-brand-strategy/">7. Marketing, Customers, and Brand Strategy</a></li>
+<li><a href="../08-operations-quality-supply-systems/">8. Operations, Quality, and Supply Systems</a></li>
+</ul>
+<h2 id="why-quantitative-analysis-matters">Why Quantitative Analysis Matters<a class="headerlink" href="#why-quantitative-analysis-matters" title="Permanent link">&para;</a></h2>
+<p>Business leaders make better decisions when they can compare evidence rather
+than rely only on instinct. Quantitative analysis does not replace judgment,
+but it gives judgment a firmer foundation.</p>
+<p>This chapter matters because it helps students:</p>
+<ul>
+<li>spot patterns</li>
+<li>evaluate assumptions</li>
+<li>compare options</li>
+<li>identify operational problems early</li>
+<li>communicate findings more clearly</li>
+</ul>
+<h2 id="chapter-roadmap">Chapter Roadmap<a class="headerlink" href="#chapter-roadmap" title="Permanent link">&para;</a></h2>
+<p>This chapter develops quantitative reasoning in six parts:</p>
+<ol>
+<li>describing data clearly</li>
+<li>spotting patterns over time</li>
+<li>forecasting and comparing relationships</li>
+<li>testing performance against plan</li>
+<li>evaluating options using criteria and scenarios</li>
+<li>presenting useful metrics in dashboards and models</li>
+</ol>
+<p>The point is not to admire numbers for their own sake. The point is to use them
+to think more carefully and argue more convincingly.</p>
+<h2 id="1-data-interpretation-and-descriptive-statistics">1. Data Interpretation and Descriptive Statistics<a class="headerlink" href="#1-data-interpretation-and-descriptive-statistics" title="Permanent link">&para;</a></h2>
+<p><strong>Data interpretation</strong> means turning raw numbers into usable meaning.</p>
+<p><strong>Descriptive statistics</strong> summarize data through measures such as:</p>
+<ul>
+<li>mean</li>
+<li>median</li>
+<li>mode</li>
+<li>range</li>
+</ul>
+<p>These tools help businesses describe what is happening before deciding why it
+is happening.</p>
+<p>Students should ask what each measure reveals. A mean may show average sales,
+but a range can show how unstable performance really is.</p>
+<h3 id="why-different-measures-matter">Why Different Measures Matter<a class="headerlink" href="#why-different-measures-matter" title="Permanent link">&para;</a></h3>
+<p>Consider a week of daily sales figures. Two businesses could share the same
+average sales while showing very different levels of stability. One might have
+steady performance each day, while another swings sharply between busy and slow
+periods. Descriptive statistics help managers see that difference.</p>
+<h3 id="interpreting-data-in-context">Interpreting Data in Context<a class="headerlink" href="#interpreting-data-in-context" title="Permanent link">&para;</a></h3>
+<p>The same number can mean different things in different settings. A defect rate
+of <code>2%</code> might be tolerable in one kind of business and alarming in another. A
+customer wait time of six minutes may feel normal in a busy café but
+unacceptable for a digital service help line. Quantitative analysis becomes
+more useful when students connect the measurement to the business context.</p>
+<h2 id="2-time-series-moving-average-and-trend-analysis">2. Time Series, Moving Average, and Trend Analysis<a class="headerlink" href="#2-time-series-moving-average-and-trend-analysis" title="Permanent link">&para;</a></h2>
+<h3 id="time-series">Time Series<a class="headerlink" href="#time-series" title="Permanent link">&para;</a></h3>
+<p>A <strong>time series</strong> is data recorded over time.</p>
+<h3 id="moving-average">Moving Average<a class="headerlink" href="#moving-average" title="Permanent link">&para;</a></h3>
+<p>A <strong>moving average</strong> smooths fluctuations by averaging recent periods.</p>
+<h3 id="trend-analysis">Trend Analysis<a class="headerlink" href="#trend-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Trend analysis</strong> examines the longer-term direction of data.</p>
+<p>If weekly sales bounce up and down, a moving average can help reveal whether
+overall demand is rising, stable, or falling.</p>
+<h3 id="seasonal-noise-vs-real-trend">Seasonal Noise vs Real Trend<a class="headerlink" href="#seasonal-noise-vs-real-trend" title="Permanent link">&para;</a></h3>
+<p>One reason these tools matter is that businesses often face noisy data. A
+school supplies company may see spikes before term starts and dips afterward. A
+manager who reacts to every short fluctuation may overcorrect. Trend analysis
+helps distinguish signal from noise.</p>
+<h3 id="time-series-interpretation-questions">Time-Series Interpretation Questions<a class="headerlink" href="#time-series-interpretation-questions" title="Permanent link">&para;</a></h3>
+<p>When students work with time-series data, useful questions include:</p>
+<ul>
+<li>Is there an underlying upward or downward trend?</li>
+<li>Are there repeating seasonal patterns?</li>
+<li>Are recent changes temporary or structural?</li>
+<li>Which outside factors may explain unusual spikes or drops?</li>
+</ul>
+<h3 id="moving-average-as-a-smoother">Moving Average as a Smoother<a class="headerlink" href="#moving-average-as-a-smoother" title="Permanent link">&para;</a></h3>
+<p>Students often understand moving averages better when they think of them as a
+way to reduce visual noise. If weekly sales are <code>110, 80, 125, 90, 130</code>, it is
+hard to know whether the business is really improving or simply bouncing up and
+down. A moving average does not solve uncertainty, but it can make the pattern
+easier to interpret.</p>
+<h2 id="3-sales-forecasting-regression-analysis-and-correlation">3. Sales Forecasting, Regression Analysis, and Correlation<a class="headerlink" href="#3-sales-forecasting-regression-analysis-and-correlation" title="Permanent link">&para;</a></h2>
+<h3 id="sales-forecasting">Sales Forecasting<a class="headerlink" href="#sales-forecasting" title="Permanent link">&para;</a></h3>
+<p><strong>Sales forecasting</strong> estimates future sales based on available evidence.</p>
+<h3 id="regression-analysis">Regression Analysis<a class="headerlink" href="#regression-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Regression analysis</strong> studies relationships between variables and can support
+prediction.</p>
+<h3 id="correlation">Correlation<a class="headerlink" href="#correlation" title="Permanent link">&para;</a></h3>
+<p><strong>Correlation</strong> describes the degree to which two variables move together.</p>
+<p>Students must remember: correlation does not automatically prove causation.</p>
+<h3 id="forecasting-is-an-argument-about-the-future">Forecasting Is an Argument About the Future<a class="headerlink" href="#forecasting-is-an-argument-about-the-future" title="Permanent link">&para;</a></h3>
+<p>Forecasts look mathematical, but they still depend on assumptions. If the
+business assumes stable demand when the market is changing quickly, the model
+may become misleading even if the calculations are correct.</p>
+<h3 id="correlation-and-caution">Correlation and Caution<a class="headerlink" href="#correlation-and-caution" title="Permanent link">&para;</a></h3>
+<p>Suppose a business notices that social media activity and sales tend to rise in
+the same weeks. That may suggest a relationship, but it does not automatically
+prove the posts caused the sales increase.</p>
+<h3 id="regression-as-a-decision-aid">Regression as a Decision Aid<a class="headerlink" href="#regression-as-a-decision-aid" title="Permanent link">&para;</a></h3>
+<p>Regression analysis can help businesses estimate how changes in one factor may
+relate to changes in another. For example, a manager might ask whether
+advertising spending and sales revenue tend to move together over time. The
+result can support forecasting, but students should still remember that human
+behavior, market shifts, and outside conditions can weaken predictive power.</p>
+<h2 id="4-ratio-analysis-and-variance-analysis">4. Ratio Analysis and Variance Analysis<a class="headerlink" href="#4-ratio-analysis-and-variance-analysis" title="Permanent link">&para;</a></h2>
+<h3 id="ratio-analysis">Ratio Analysis<a class="headerlink" href="#ratio-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Ratio analysis</strong> compares figures to evaluate performance more meaningfully
+than raw totals alone.</p>
+<h3 id="variance-analysis">Variance Analysis<a class="headerlink" href="#variance-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Variance analysis</strong> compares actual results with budgeted or expected results.</p>
+<p>This helps managers ask:</p>
+<ul>
+<li>Where did performance differ from plan?</li>
+<li>Was the variance favorable or unfavorable?</li>
+<li>What caused the difference?</li>
+</ul>
+<p>Variance analysis is useful because it turns disappointment or surprise into a
+more precise management conversation. Instead of saying "results were bad,"
+leaders can ask which part of the plan failed and why.</p>
+<h3 id="variances-lead-to-action">Variances Lead to Action<a class="headerlink" href="#variances-lead-to-action" title="Permanent link">&para;</a></h3>
+<p>Variance analysis matters most when it triggers better decisions. If labor cost
+is above budget, managers should not stop at "unfavorable variance." They
+should ask why the difference happened and whether it is temporary or systemic.</p>
+<h3 id="favorable-and-unfavorable-are-not-the-end">Favorable and Unfavorable Are Not the End<a class="headerlink" href="#favorable-and-unfavorable-are-not-the-end" title="Permanent link">&para;</a></h3>
+<p>Students should be careful with the words favorable and unfavorable. A
+favorable variance may still signal a hidden issue. If training cost is below
+budget, that may look positive, but it could also mean staff development is
+being ignored. The number is a starting point for investigation, not the whole
+story.</p>
+<h2 id="5-decision-criteria-and-cost-benefit-analysis">5. Decision Criteria and Cost-Benefit Analysis<a class="headerlink" href="#5-decision-criteria-and-cost-benefit-analysis" title="Permanent link">&para;</a></h2>
+<h3 id="decision-criteria">Decision Criteria<a class="headerlink" href="#decision-criteria" title="Permanent link">&para;</a></h3>
+<p><strong>Decision criteria</strong> are the standards used to judge options.</p>
+<p>Examples:</p>
+<ul>
+<li>highest expected return</li>
+<li>lowest risk</li>
+<li>fastest payback</li>
+<li>strongest ethical fit</li>
+</ul>
+<h3 id="cost-benefit-analysis">Cost-Benefit Analysis<a class="headerlink" href="#cost-benefit-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Cost-benefit analysis</strong> compares expected benefits with expected costs in a
+structured way.</p>
+<h3 id="quantitative-criteria-need-qualitative-context">Quantitative Criteria Need Qualitative Context<a class="headerlink" href="#quantitative-criteria-need-qualitative-context" title="Permanent link">&para;</a></h3>
+<p>Some options may look better numerically but worse strategically or ethically.
+A lower-cost option may weaken quality. A higher-return option may increase
+risk beyond what the business can comfortably manage.</p>
+<h3 id="cost-benefit-analysis-in-real-use">Cost-Benefit Analysis in Real Use<a class="headerlink" href="#cost-benefit-analysis-in-real-use" title="Permanent link">&para;</a></h3>
+<p>Cost-benefit analysis works best when benefits are defined clearly. Some
+benefits are directly financial, while others are indirect and harder to
+measure.</p>
+<h3 id="decision-criteria-depend-on-purpose">Decision Criteria Depend on Purpose<a class="headerlink" href="#decision-criteria-depend-on-purpose" title="Permanent link">&para;</a></h3>
+<p>Different organizations may weight decision criteria differently.</p>
+<ul>
+<li>a startup may prioritize growth potential</li>
+<li>a school-based venture may prioritize low risk and simple execution</li>
+<li>a social enterprise may place more weight on stakeholder impact</li>
+</ul>
+<p>This matters because the numerically highest payoff is not always the most
+appropriate choice.</p>
+<h2 id="6-forecast-reliability-scenario-comparison-and-quantitative-assumptions">6. Forecast Reliability, Scenario Comparison, and Quantitative Assumptions<a class="headerlink" href="#6-forecast-reliability-scenario-comparison-and-quantitative-assumptions" title="Permanent link">&para;</a></h2>
+<h3 id="forecast-reliability">Forecast Reliability<a class="headerlink" href="#forecast-reliability" title="Permanent link">&para;</a></h3>
+<p><strong>Forecast reliability</strong> concerns how much confidence decision-makers should
+place in a forecast.</p>
+<h3 id="scenario-comparison">Scenario Comparison<a class="headerlink" href="#scenario-comparison" title="Permanent link">&para;</a></h3>
+<p><strong>Scenario comparison</strong> examines different plausible futures, such as best
+case, base case, and worst case.</p>
+<h3 id="quantitative-assumption">Quantitative Assumption<a class="headerlink" href="#quantitative-assumption" title="Permanent link">&para;</a></h3>
+<p>A <strong>quantitative assumption</strong> is a numeric estimate built into a model, such as:</p>
+<ul>
+<li>demand growth</li>
+<li>cost inflation</li>
+<li>staff productivity</li>
+</ul>
+<p>One weak assumption can distort a whole model. That is why good analysts make
+assumptions visible and test what happens when they change.</p>
+<h3 id="scenario-comparison-as-strategic-discipline">Scenario Comparison as Strategic Discipline<a class="headerlink" href="#scenario-comparison-as-strategic-discipline" title="Permanent link">&para;</a></h3>
+<p>Scenario comparison teaches students to think in ranges rather than single
+point estimates. Instead of assuming one future, the business can compare a
+cautious scenario, a most-likely scenario, and an optimistic scenario.</p>
+<h3 id="assumptions-should-be-visible">Assumptions Should Be Visible<a class="headerlink" href="#assumptions-should-be-visible" title="Permanent link">&para;</a></h3>
+<p>Many weak models hide important assumptions inside the calculation. Stronger
+models state them openly:</p>
+<ul>
+<li>expected demand growth</li>
+<li>expected cost inflation</li>
+<li>staffing needs</li>
+<li>average selling price</li>
+</ul>
+<p>When assumptions are visible, they can be tested, challenged, and improved.</p>
+<div class="admonition mascot-warning">
+<p class="admonition-title">Precise Numbers Can Still Be Wrong</p>
+<p><img src="../../img/mascot/warning.png" class="mascot-admonition-img" alt="Quinn warning pose">
+A forecast that says demand will be exactly <code>1,842</code> units can look very
+confident while resting on weak assumptions. Specific numbers are useful,
+but false certainty is expensive.</p>
+</div>
+<h2 id="7-financial-modeling-operational-metrics-and-dashboard-reporting">7. Financial Modeling, Operational Metrics, and Dashboard Reporting<a class="headerlink" href="#7-financial-modeling-operational-metrics-and-dashboard-reporting" title="Permanent link">&para;</a></h2>
+<h3 id="financial-modeling">Financial Modeling<a class="headerlink" href="#financial-modeling" title="Permanent link">&para;</a></h3>
+<p><strong>Financial modeling</strong> means building a structured representation of how
+financial outcomes may change under different assumptions.</p>
+<h3 id="operational-metrics">Operational Metrics<a class="headerlink" href="#operational-metrics" title="Permanent link">&para;</a></h3>
+<p><strong>Operational metrics</strong> measure key aspects of business performance, such as:</p>
+<ul>
+<li>delivery time</li>
+<li>defect rate</li>
+<li>customer wait time</li>
+<li>stock turnover</li>
+</ul>
+<h3 id="dashboard-reporting">Dashboard Reporting<a class="headerlink" href="#dashboard-reporting" title="Permanent link">&para;</a></h3>
+<p><strong>Dashboard reporting</strong> presents important metrics in a compact, visible format
+for monitoring performance.</p>
+<p>Good dashboards show what matters most. Bad dashboards overwhelm people with
+data that looks busy but helps no one decide anything.</p>
+<h3 id="what-makes-a-dashboard-useful">What Makes a Dashboard Useful<a class="headerlink" href="#what-makes-a-dashboard-useful" title="Permanent link">&para;</a></h3>
+<p>A strong dashboard usually:</p>
+<ul>
+<li>highlights a small number of meaningful metrics</li>
+<li>updates at a useful frequency</li>
+<li>distinguishes normal variation from warning signals</li>
+<li>helps managers know when action is needed</li>
+</ul>
+<h3 id="dashboard-overload">Dashboard Overload<a class="headerlink" href="#dashboard-overload" title="Permanent link">&para;</a></h3>
+<p>Many weak dashboards fail because they show too many metrics without hierarchy.
+If every number is highlighted, no number is truly standing out.</p>
+<h3 id="dashboard-design-for-managers">Dashboard Design for Managers<a class="headerlink" href="#dashboard-design-for-managers" title="Permanent link">&para;</a></h3>
+<p>A good dashboard usually answers three practical questions:</p>
+<ul>
+<li>What is happening right now?</li>
+<li>Is it normal or unusual?</li>
+<li>What may need attention next?</li>
+</ul>
+<p>That is why dashboards often work best when they use a small number of
+well-chosen metrics rather than trying to display every available number.</p>
+<h2 id="8-case-study-harbor-prints">8. Case Study: Harbor Prints<a class="headerlink" href="#8-case-study-harbor-prints" title="Permanent link">&para;</a></h2>
+<p><strong>Harbor Prints</strong> sells custom posters and event banners.</p>
+<p>Managers analyze:</p>
+<ul>
+<li>monthly sales time series</li>
+<li>moving averages to smooth seasonal spikes</li>
+<li>variance between planned and actual costs</li>
+<li>operational metrics for delivery speed</li>
+</ul>
+<p>They discover that revenue is rising, but late deliveries are also increasing.
+Dashboard reporting makes this visible. The result is a better decision:
+operations improvement becomes just as urgent as marketing expansion.</p>
+<h3 id="phase-2-scenario-comparison">Phase 2: Scenario Comparison<a class="headerlink" href="#phase-2-scenario-comparison" title="Permanent link">&para;</a></h3>
+<p>Harbor Prints then compares three scenarios for the next term:</p>
+<ol>
+<li>conservative demand growth</li>
+<li>moderate demand growth</li>
+<li>strong demand growth</li>
+</ol>
+<p>Under the strongest scenario, revenue looks excellent, but service quality and
+delivery capacity become stressed. Under the conservative scenario, expansion
+equipment may sit partly idle. The scenario comparison shows that the "best"
+decision depends on which assumptions appear most credible.</p>
+<h3 id="phase-3-from-forecast-to-management-choice">Phase 3: From Forecast to Management Choice<a class="headerlink" href="#phase-3-from-forecast-to-management-choice" title="Permanent link">&para;</a></h3>
+<p>Harbor Prints now faces a practical decision. Should it buy additional printer
+capacity immediately, hire temporary labor, or wait until demand becomes more
+certain? The quantitative work does not make the choice automatic, but it does
+clarify the options and the assumptions behind each one.</p>
+<h3 id="phase-4-turning-metrics-into-a-dashboard">Phase 4: Turning Metrics Into a Dashboard<a class="headerlink" href="#phase-4-turning-metrics-into-a-dashboard" title="Permanent link">&para;</a></h3>
+<p>Management eventually selects a few priority measures:</p>
+<ul>
+<li>weekly order volume</li>
+<li>average turnaround time</li>
+<li>late-delivery rate</li>
+<li>printing error rate</li>
+<li>gross margin per order</li>
+</ul>
+<p>This is a strong example of dashboard thinking because the measures connect
+directly to the business problem instead of floating as abstract statistics.</p>
+<h2 id="9-common-misunderstandings">9. Common Misunderstandings<a class="headerlink" href="#9-common-misunderstandings" title="Permanent link">&para;</a></h2>
+<h3 id="more-data-automatically-means-better-decisions">"More data automatically means better decisions."<a class="headerlink" href="#more-data-automatically-means-better-decisions" title="Permanent link">&para;</a></h3>
+<p>Too much data can hide the most important pattern.</p>
+<h3 id="a-forecast-is-a-prediction-of-what-will-happen">"A forecast is a prediction of what will happen."<a class="headerlink" href="#a-forecast-is-a-prediction-of-what-will-happen" title="Permanent link">&para;</a></h3>
+<p>A forecast is better understood as an estimate based on current evidence and
+assumptions.</p>
+<h3 id="correlation-proves-one-thing-causes-another">"Correlation proves one thing causes another."<a class="headerlink" href="#correlation-proves-one-thing-causes-another" title="Permanent link">&para;</a></h3>
+<p>No. It only shows a relationship.</p>
+<h3 id="dashboards-are-useful-because-they-look-professional">"Dashboards are useful because they look professional."<a class="headerlink" href="#dashboards-are-useful-because-they-look-professional" title="Permanent link">&para;</a></h3>
+<p>They are useful only if they help people monitor and decide.</p>
+<h3 id="the-most-precise-model-is-always-the-best-model">"The most precise model is always the best model."<a class="headerlink" href="#the-most-precise-model-is-always-the-best-model" title="Permanent link">&para;</a></h3>
+<p>Not if the extra complexity makes assumptions harder to understand or explain.
+Sometimes a simpler model with clearer logic is more useful.</p>
+<h2 id="10-analysis-toolkit">10. Analysis Toolkit<a class="headerlink" href="#10-analysis-toolkit" title="Permanent link">&para;</a></h2>
+<ul>
+<li>What pattern does the data show?</li>
+<li>Which descriptive measure is most helpful here?</li>
+<li>Is the business reacting to a real trend or short-term noise?</li>
+<li>Which assumptions matter most in the forecast?</li>
+<li>What does the variance suggest about execution?</li>
+<li>Which decision criteria should matter most?</li>
+<li>Which metrics deserve dashboard attention?</li>
+</ul>
+<h2 id="11-worked-comparison-two-expansion-options">11. Worked Comparison: Two Expansion Options<a class="headerlink" href="#11-worked-comparison-two-expansion-options" title="Permanent link">&para;</a></h2>
+<p>Imagine a small snack company deciding between:</p>
+<ol>
+<li>adding a second kiosk</li>
+<li>extending hours at the existing kiosk</li>
+</ol>
+<p>Relevant quantitative questions include:</p>
+<ul>
+<li>What does recent demand suggest?</li>
+<li>Which option has lower fixed-cost increase?</li>
+<li>Which option has faster payback?</li>
+<li>Which assumptions are most uncertain?</li>
+<li>What operational metrics would signal success?</li>
+</ul>
+<p>Students can see how many chapter concepts combine in one comparison:</p>
+<ul>
+<li>time-series data informs demand expectations</li>
+<li>scenario comparison tests uncertainty</li>
+<li>cost-benefit analysis compares financial logic</li>
+<li>operational metrics help evaluate performance after the decision</li>
+</ul>
+<h2 id="12-applied-reflection">12. Applied Reflection<a class="headerlink" href="#12-applied-reflection" title="Permanent link">&para;</a></h2>
+<p>Choose a business context such as a store, café, club fundraiser, or online
+seller. Write a short analysis covering:</p>
+<ul>
+<li>one useful time-series variable</li>
+<li>one forecast that would matter</li>
+<li>one variance worth monitoring</li>
+<li>one dashboard metric that would help managers act sooner</li>
+</ul>
+<h2 id="13-extended-example-cafe-forecast-reliability">13. Extended Example: Café Forecast Reliability<a class="headerlink" href="#13-extended-example-cafe-forecast-reliability" title="Permanent link">&para;</a></h2>
+<p>Imagine a café forecasting demand for a new exam-season snack bundle.</p>
+<p>The manager has:</p>
+<ul>
+<li>last year's seasonal sales data</li>
+<li>current student survey data</li>
+<li>average daily footfall</li>
+<li>ingredient cost estimates</li>
+</ul>
+<p>The manager builds a forecast, but reliability depends on several questions:</p>
+<ul>
+<li>Is this year's student behavior similar to last year's?</li>
+<li>Are survey responses realistic or overly optimistic?</li>
+<li>Could weather or exam scheduling change demand?</li>
+<li>Are ingredient prices stable enough to trust the margin estimate?</li>
+</ul>
+<p>If forecast reliability appears weak, the manager might respond by:</p>
+<ul>
+<li>testing the product in a shorter pilot</li>
+<li>keeping inventory lower at first</li>
+<li>collecting updated demand data mid-period</li>
+<li>revising the model once real sales appear</li>
+</ul>
+<p>This example helps students see that forecast reliability is never only a math
+issue. It is also a context and assumption issue.</p>
+<h2 id="14-practice-questions">14. Practice Questions<a class="headerlink" href="#14-practice-questions" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Explain the difference between raw data and interpreted information.</li>
+<li>Describe the purpose of descriptive statistics.</li>
+<li>Explain how time series and moving averages are useful.</li>
+<li>Distinguish between trend analysis and short-term fluctuation.</li>
+<li>Explain the purpose of sales forecasting.</li>
+<li>Describe the relationship between correlation and regression.</li>
+<li>Explain how variance analysis supports control.</li>
+<li>Describe the role of decision criteria and cost-benefit analysis.</li>
+<li>Explain why forecast reliability and assumptions matter.</li>
+<li>Describe the value of dashboard reporting.</li>
+</ol>
+<h2 id="15-microsim-idea">15. MicroSim Idea<a class="headerlink" href="#15-microsim-idea" title="Permanent link">&para;</a></h2>
+<p><strong>MicroSim: Forecast and Compare</strong></p>
+<p>Students adjust:</p>
+<ul>
+<li>trend strength</li>
+<li>seasonal fluctuation</li>
+<li>cost assumptions</li>
+<li>scenario choice</li>
+<li>dashboard metric selection</li>
+</ul>
+<p>Outputs show:</p>
+<ul>
+<li>sales forecast</li>
+<li>favorable or unfavorable variances</li>
+<li>scenario outcomes</li>
+<li>dashboard alerts</li>
+</ul>
+<h2 id="16-key-takeaways">16. Key Takeaways<a class="headerlink" href="#16-key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Quantitative analysis helps businesses compare options more clearly.</li>
+<li>Descriptive tools summarize what is happening.</li>
+<li>Forecasting tools estimate what may happen next.</li>
+<li>Variance and ratio analysis support monitoring and control.</li>
+<li>Strong decisions depend on decision criteria and realistic assumptions.</li>
+<li>Dashboards are useful when they highlight the few metrics that matter most.</li>
+</ul>
+<div class="admonition mascot-celebration">
+<p class="admonition-title">Numbers Need Judgment</p>
+<p><img src="../../img/mascot/celebration.png" class="mascot-admonition-img" alt="Quinn celebration pose">
+Think like a builder. The smartest analysts do not just run the model. They
+ask whether the model reflects reality well enough to support a real
+decision.</p>
+</div>
+<h2 id="chapter-wrap-up">Chapter Wrap-Up<a class="headerlink" href="#chapter-wrap-up" title="Permanent link">&para;</a></h2>
+<p>This chapter showed how data and models support business judgment. Quantitative
+tools can reveal patterns, compare scenarios, and improve discipline, but they
+work best when assumptions are visible and interpretation stays grounded in the
+business context. Next, we turn to ethics, responsibility, and sustainability,
+where decisions must be judged on more than financial performance alone.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../08-operations-quality-supply-systems/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. Operations, Quality, and Supply Systems">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                8. Operations, Quality, and Supply Systems
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../10-ethics-responsibility-sustainable-business/" class="md-footer__link md-footer__link--next" aria-label="Next: 10. Ethics, Responsibility, and Sustainable Business">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                10. Ethics, Responsibility, and Sustainable Business
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy", "content.action.edit", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../js/extra.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+    
+  </body>
+</html>

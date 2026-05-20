@@ -1,0 +1,217 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Business Purpose,,FOUND
+2,Needs And Wants,,FOUND
+3,Scarcity,,FOUND
+4,Opportunity Cost,3,FOUND
+5,Goods And Services,2,FOUND
+6,Value Proposition,1|5,FOUND
+7,Inputs Processes Outputs,5,FOUND
+8,Added Value,6|7,FOUND
+9,Revenue,5,FOUND
+10,Cost,5,FOUND
+11,Profit,9|10,FOUND
+12,Cash Flow,9|10,FOUND
+13,Stakeholder,1,FOUND
+14,Market,2|5,FOUND
+15,Competition,14,FOUND
+16,Risk,4|15,FOUND
+17,Decision Making,4|16,FOUND
+18,Tradeoff,10|16,FOUND
+19,Microenvironment,14|13,ENV
+20,Macroenvironment,14|15,ENV
+21,PESTLE Analysis,17,ENV
+22,Economic Cycle,20,ENV
+23,Interest Rates,22,ENV
+24,Inflation,22,ENV
+25,Exchange Rates,22,ENV
+26,Government Policy,21,ENV
+27,Regulation,26,ENV
+28,Technological Change,20,ENV
+29,Social Trends,20,ENV
+30,Environmental Pressure,21,ENV
+31,Scenario Planning,21|16,ENV
+32,Business Ecosystem,19|20,ENV
+33,Industry Dynamics,32|15,ENV
+34,Market Growth,14|22,ENV
+35,Barriers To Entry,33,ENV
+36,Competitive Pressure,33|35,ENV
+37,Entrepreneurship,1|4,ORG
+38,Intrapreneurship,37|17,ORG
+39,Business Objectives,1|13,ORG
+40,Mission Statement,39,ORG
+41,Vision Statement,39,ORG
+42,Business Structure,39,ORG
+43,Sole Proprietorship,42,ORG
+44,Partnership,42,ORG
+45,Corporation,42,ORG
+46,Franchise Model,42,ORG
+47,Social Enterprise,42|13,ORG
+48,Multinational Enterprise,45|33,ORG
+49,Public Sector Organization,42,ORG
+50,Private Sector Organization,42,ORG
+51,Corporate Governance,13|45,ORG
+52,Board Of Directors,51,ORG
+53,Shareholder Value,45|11,ORG
+54,Stakeholder Conflict,13|51,ORG
+55,Strategic Analysis,17|21,STRAT
+56,Competitive Advantage,6|15,STRAT
+57,SWOT Analysis,55|21,STRAT
+58,Ansoff Matrix,55|14,STRAT
+59,Porters Five Forces,55|33,STRAT
+60,Growth Strategy,55|39,STRAT
+61,Internal Growth,60,STRAT
+62,External Growth,60,STRAT
+63,Merger,62,STRAT
+64,Acquisition,62,STRAT
+65,Joint Venture,62,STRAT
+66,Strategic Alliance,62,STRAT
+67,Economies Of Scale,62|10,STRAT
+68,Diseconomies Of Scale,67,STRAT
+69,Synergy,62|68,STRAT
+70,Decision Tree,55|16,STRAT
+71,Sensitivity Analysis,70|60,STRAT
+72,Strategic Positioning,56|59,STRAT
+73,Organizational Structure,42|13,HRM
+74,Hierarchy,73,HRM
+75,Flat Structure,73,HRM
+76,Matrix Structure,73,HRM
+77,Centralization,73|17,HRM
+78,Decentralization,73|17,HRM
+79,Span Of Control,73,HRM
+80,Delegation,79|17,HRM
+81,Leadership Style,73|17,HRM
+82,Management Functions,81,HRM
+83,Motivation Theory,81|13,HRM
+84,Maslows Hierarchy,83,HRM
+85,Herzbergs Theory,83,HRM
+86,McGregors Theory X Y,83,HRM
+87,Communication Flow,73|81,HRM
+88,Collective Bargaining,87|13,HRM
+89,Performance Appraisal,83|87,HRM
+90,Workforce Planning,89|73,HRM
+91,Sources Of Finance,1|16,FINA
+92,Equity Finance,91,FINA
+93,Debt Finance,91,FINA
+94,Venture Capital,91|60,FINA
+95,Fixed Costs,10,FINA
+96,Variable Costs,10,FINA
+97,Contribution,95|96,FINA
+98,Break Even Analysis,95|96|9,FINA
+99,Income Statement,9|10|11,FINA
+100,Balance Sheet,12|11,FINA
+101,Cash Flow Statement,12,FINA
+102,Working Capital,100|101,FINA
+103,Liquidity Ratio,100|102,FINA
+104,Profitability Ratio,99|100,FINA
+105,Efficiency Ratio,99|100,FINA
+106,Cash Budget,101|17,FINA
+107,Payback Period,106|16,FINA
+108,Net Present Value,101|17|107,FINA
+109,Market Orientation,14|13,MKTG
+110,Product Orientation,6,MKTG
+111,Customer Orientation,109|13,MKTG
+112,Market Research,17|14,MKTG
+113,Primary Research,112,MKTG
+114,Secondary Research,112,MKTG
+115,Market Segmentation,112|14,MKTG
+116,Target Market,115,MKTG
+117,Positioning,116|110,MKTG
+118,Marketing Objectives,109|1,MKTG
+119,Product Strategy,118|117,MKTG
+120,Pricing Strategy,118|56,MKTG
+121,Place Strategy,118,MKTG
+122,Promotion Strategy,118|119,MKTG
+123,Brand Identity,117|122,MKTG
+124,Digital Marketing,112|122,MKTG
+125,Omnichannel Strategy,124|121,MKTG
+126,International Marketing,124|123,MKTG
+127,Operations Management,7|17,OPS
+128,Job Production,127,OPS
+129,Batch Production,127,OPS
+130,Flow Production,127,OPS
+131,Lean Production,130|10,OPS
+132,Mass Customization,130|14,OPS
+133,Quality Assurance,127|13,OPS
+134,Quality Control,127|13,OPS
+135,Total Quality Management,133|134,OPS
+136,Kaizen,135,OPS
+137,Benchmarking,133|15,OPS
+138,Location Decision,127|20,OPS
+139,Supply Chain,138|14,OPS
+140,Inventory Management,139|10,OPS
+141,Buffer Stock,140,OPS
+142,Just In Time,140|141,OPS
+143,Business Continuity,139|16,OPS
+144,Contingency Planning,143|16,OPS
+145,Data Interpretation,17,DATA
+146,Descriptive Statistics,145,DATA
+147,Time Series,145,DATA
+148,Moving Average,147,DATA
+149,Trend Analysis,147|148,DATA
+150,Sales Forecasting,149|112,DATA
+151,Regression Analysis,145|149,DATA
+152,Correlation,145|151,DATA
+153,Ratio Analysis,99|100|101,DATA
+154,Variance Analysis,106|145,DATA
+155,Decision Criteria,145|18,DATA
+156,Cost Benefit Analysis,155|108,DATA
+157,Forecast Reliability,150|152,DATA
+158,Scenario Comparison,157|70,DATA
+159,Quantitative Assumption,145|16,DATA
+160,Financial Modeling,153|154,DATA
+161,Operational Metrics,160|127,DATA
+162,Dashboard Reporting,160|161,DATA
+163,Ethical Dilemma,13|18,ETHC
+164,Corporate Responsibility,163|51,ETHC
+165,Sustainability,164|30,ETHC
+166,Triple Bottom Line,165|39,ETHC
+167,Environmental Social Governance,164|165,ETHC
+168,Business Ethics,163,ETHC
+169,Governance Policy,168|51,ETHC
+170,Stakeholder Impact,164|54,ETHC
+171,Reputation Risk,170|16,ETHC
+172,Compliance Culture,168|81,ETHC
+173,Whistleblowing,172|169,ETHC
+174,Fair Trade,164,ETHC
+175,Circular Economy,165|139,ETHC
+176,Carbon Footprint,165|139,ETHC
+177,Diversity Inclusion,168,ETHC
+178,Responsible Sourcing,174,ETHC
+179,Social Impact,164|178,ETHC
+180,Ethical Decision Framework,163|17|170,ETHC
+181,Globalization,25|28,GLOB
+182,International Trade,181|14,GLOB
+183,Trade Bloc,182,GLOB
+184,Exchange Risk,181|25,GLOB
+185,Cross Cultural Management,181|87,GLOB
+186,Localization,185|116,GLOB
+187,Global Branding,123|181,GLOB
+188,Market Entry,60,GLOB
+189,Exporting,188,GLOB
+190,Licensing,188,GLOB
+191,Foreign Direct Investment,188|91,GLOB
+192,Offshoring,182|139,GLOB
+193,Outsourcing,182|66,GLOB
+194,Global Supply Chain,182|139,GLOB
+195,Geopolitical Risk,194|16,GLOB
+196,Tariff Barrier,182|27,GLOB
+197,Labor Standards,185|177,GLOB
+198,Global Competition,181|15|188,GLOB
+199,Case Study Analysis,55|17,IA
+200,Evidence Based Judgment,17|199,IA
+201,Research Question,200|112,IA
+202,Primary Data Collection,200|113,IA
+203,Secondary Data Review,200|114,IA
+204,Sampling Method,202|203,IA
+205,Questionnaire Design,202|204,IA
+206,Interview Protocol,202|204,IA
+207,Data Reliability,202|157,IA
+208,Data Validity,203|157,IA
+209,Research Ethics,200|180,IA
+210,Internal Assessment,199|200|209,IA
+211,Business Recommendation,210|17,IA
+212,Implementation Plan,211|144,IA
+213,Evaluation Criteria,211|155,IA
+214,Reflective Conclusion,213|208,IA
+215,Strategic Justification,211|72|108,IA
+216,Presentation Of Findings,214|215,IA
