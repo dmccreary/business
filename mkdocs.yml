@@ -8,11 +8,15 @@ site_description: 'An ABET-aligned intelligent textbook on business fundamentals
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/business/'
 
-# Hooks — runs local Python before/after page processing
-# social_override.py lets per-page `image:` frontmatter override the auto-
-# generated social card URL for og:image and twitter:image meta tags.
+# Hooks — runs local Python before/after page processing.
+# Zensical does not load `hooks:` entries at all, so anything here must be
+# harmless (or a no-op) under Zensical. The former social-preview hook
+# (plugins/social_override.py) has been replaced by overrides/main.html
+# (theme.custom_dir below), which works under both builders. The one
+# remaining hook is a MkDocs-only guard that warns on `mkdocs serve` (see
+# hooks/mkdocs_serve_warning.py) and stays silent on `mkdocs build`.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -64,6 +68,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   # logo: img/logo.png
   # favicon: img/favicon.ico
@@ -139,19 +145,15 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js
   - js/katex.js
 
-# Exclude prompt scratch files and TODOs from build/search/sitemap
+# Exclude prompt scratch files and TODOs from build/search/sitemap.
+# Substring-match globs (not prefix-anchored) so variants like
+# `mascot-image-prompts.md` are still caught.
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   **/TODO.md
   img/mascot/*.md
   learning-graph/logs/**
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:
